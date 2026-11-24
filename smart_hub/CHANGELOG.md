@@ -1,5 +1,64 @@
 # Changelog
 
+## [3.6.5] — 2026-11-24
+
+### Added
+- BT bridges are found on the network and shown on their own page below the router, with their clients, firmware and radio link; settings behind the page's settings button.
+- BT bridge firmware is updated from the hub like module firmware: "BT-Bridge" appears in the update list when a master or client is older than the file, master first, then each chosen client over its own WLAN or, failing that, over the radio link. The commands go through the router; the bridge's web interface is only read.
+- While a BT bridge is updated, the modules behind it are not reported to Home Assistant as faulty and show "Update" in the communication table; their error counters are reset afterwards.
+- The "BT-Bridges" menu entry and page stay as long as a bridge is registered (a module flagged as wireless, or a master found in the network); without a confirmed master the page names what is known and points to the set-up row.
+- A BT bridge master is asked over the router through the wireless addresses the router reports, also when mDNS finds nothing: the log says whether it is in the WLAN, and a master that answers is taken over by its address.
+- BT-Bridges settings: without a master in the WLAN the WLAN name and password can still be sent by cable to the master in front of a module address (unverified by the master).
+- System settings: "BT-Bridge ins WLAN bringen" opens the set-up hotspot of a bridge that is not in the WLAN yet, by cable through one of its modules, and shows the one-time password.
+- The system backup keeps one line per BT bridge master, between the router and the modules; a restore enters the bridges again.
+- Under settings, all BT bridge masters can be given new WLAN credentials at once through the router, or open its set-up hotspot with a one-time password, shown as a QR code a phone can join for a master that has lost its WLAN.
+- The hub asks the BT bridge masters for their status through the router every minute in normal operation, so the page shows a master that has lost its WLAN and whether its hotspot is still open.
+- Each BT bridge client on the bridges page has a button that checks it through the router and reads its BT reserve again.
+- BT bridge masters are read over WLAN only every 10 minutes and when their page opens; their counters come through the router, shown per client and resettable under settings.
+- With BT bridge 1.2.14 the status through the router also carries the BT reserve, the WLAN level and stale WLAN data, so the page and the update offer stay current between the web reads.
+- BT bridge firmware 1.2.14 is shipped.
+- The BT bridge status is read through the router once a minute in a short, silent server-mode turn, since the router passes module answers on only there; the page shows the current state. Counters show per client as shares of its requests.
+- A BT bridge image can be uploaded in the browser for one update; it is removed afterwards, and only the shipped files are offered.
+
+### Changed
+- A failed module update logs where the router gave up (its ISP state: level, retries, errors, bytes sent).
+- "Modul aus dem Update-Modus holen" (system settings) restarts any module address, also one missing from the read-in, and shows whether the module confirmed it.
+- A BT bridge found in the network is shown only once a module of this router reports it, so a second hub in the same network no longer picks up another hub's bridge.
+- A BT bridge client that gives no status (bridge switched off or removed) is asked every 10 minutes instead of every minute.
+- During a BT bridge update Home Assistant keeps working: the router is held only for the few short commands, not for the whole update.
+- A lost switch to server mode is sent again; BT bridge queries are skipped without confirmed server mode instead of waiting 10 s, bridge commands switch silently, and counter resets log at debug.
+- BT bridge firmware 1.3.0 is shipped.
+- The BT bridge refresh button asks status and counters in one silent server-mode switch.
+- BT bridge page: per client a "Kommunikation" row (slow, retried, unanswered in %) without the request count; first router status only in the debug log.
+- Switching the router to server mode waits only until the router reports it, instead of a fixed second.
+- BT bridge masters are found by mDNS only and need no file of their own; the entry by IP address is gone.
+
+### Fixed
+- Temperature limits of an automation trigger can only be set from 0 to 60 degrees: a negative limit was stored as a value above 60, which every module compares as a positive temperature, so the automation never triggered. Existing automations with a negative limit have to be saved again.
+- The debug log no longer shows the WLAN password or the hotspot password sent to a BT bridge; they appear as '*'.
+- A module that still sits in its boot loader after a firmware update (version request answered with FF 02) gets its channel power pulsed once, which starts the new firmware; the outcome is logged.
+- The module update page shows "Abschluss..." instead of "Update: OK" until the router has reported the result of a module.
+- A module that does not answer at start is logged as "not responding" and left out, instead of being read in with an empty automation list.
+- Automation descriptions are right for local flag 8, SC Mini inputs, shutter position from transfer and the 8th logic input; unknown automation lines are kept on save.
+- Module list read-in, dimming of unknown modules, offline cover positions, the license page and a stuck router during module flashing are handled correctly.
+- BT bridges: commands go through a connected client, counters are reset only after a real update attempt, odd values from the bridge no longer break the pages.
+- Configuration pages: adding a module waits for running bus commands, settings forms change only their own fields, restore opens only offered backups.
+- Changing a module address keeps reserved addresses without a module intact.
+- If switching to server mode for a BT bridge query fails, the hub returns to operate mode.
+- Opening and cancelling the automation dialog no longer changes the rule, and rules triggered by mode or collective commands or forwarded from another router open without an error.
+- A corrupted router frame or a lost mode answer no longer stalls the event server or a configuration command.
+- Names with quotes or angle brackets are shown and saved correctly on the settings pages instead of being cut off.
+- A module list upload survives a lost answer, gives up instead of running forever on a module that never acknowledges, and is repeated next time after a refused package.
+- Air sensor calibration, baud rate change, forward table and router test pages release the router if a router answer is lost, instead of cutting off Home Assistant until a restart.
+- Automations step 3: deleting or changing a forward acts on the forward chosen, not on an external trigger.
+- Saving settings or automations is refused if another module was opened meanwhile, instead of writing into that module.
+- A module whose setup failed no longer stops the event server; SC XL-1 and FanMatrix are no longer dropped at start.
+- A failed start closes the serial port before retrying, and after three failed starts the hub starts without reading the system.
+- Setpoint 2 of Smart Controllers is uploaded from the right bytes instead of an absurd value.
+- Automations triggered by a mode or collective command are no longer duplicated in the target module on each save.
+- An unknown network command no longer repeats the previous command.
+- The configuration pages serve no files outside their folders, accept the HA user header only from the HA network, refuse actions triggered by foreign web pages, and answer each network client on its own connection.
+
 ## [3.6.4] — 2026-09-21
 
 ### Fixed
