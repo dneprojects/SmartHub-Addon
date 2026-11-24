@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [3.6.5] — 2026-11-24
 
 ### Added
 - BT bridges are found on the network and shown on their own page below the router, with their clients, firmware and radio link; settings behind the page's settings button.
@@ -20,9 +20,22 @@
 - The BT bridge status is read through the router once a minute in a short, silent server-mode turn, since the router passes module answers on only there; the page shows the current state. Counters show per client as shares of its requests.
 - A BT bridge image can be uploaded in the browser for one update; it is removed afterwards, and only the shipped files are offered.
 
-## [3.6.4] — 2026-09-21
+### Changed
+- A failed module update logs where the router gave up (its ISP state: level, retries, errors, bytes sent).
+- "Modul aus dem Update-Modus holen" (system settings) restarts any module address, also one missing from the read-in, and shows whether the module confirmed it.
+- A BT bridge found in the network is shown only once a module of this router reports it, so a second hub in the same network no longer picks up another hub's bridge.
+- A BT bridge client that gives no status (bridge switched off or removed) is asked every 10 minutes instead of every minute.
+- During a BT bridge update Home Assistant keeps working: the router is held only for the few short commands, not for the whole update.
+- A lost switch to server mode is sent again; BT bridge queries are skipped without confirmed server mode instead of waiting 10 s, bridge commands switch silently, and counter resets log at debug.
+- BT bridge firmware 1.3.0 is shipped.
+- The BT bridge refresh button asks status and counters in one silent server-mode switch.
+- BT bridge page: per client a "Kommunikation" row (slow, retried, unanswered in %) without the request count; first router status only in the debug log.
+- Switching the router to server mode waits only until the router reports it, instead of a fixed second.
+- BT bridge masters are found by mDNS only and need no file of their own; the entry by IP address is gone.
 
 ### Fixed
+- Temperature limits of an automation trigger can only be set from 0 to 60 degrees: a negative limit was stored as a value above 60, which every module compares as a positive temperature, so the automation never triggered. Existing automations with a negative limit have to be saved again.
+- The debug log no longer shows the WLAN password or the hotspot password sent to a BT bridge; they appear as '*'.
 - A module that still sits in its boot loader after a firmware update (version request answered with FF 02) gets its channel power pulsed once, which starts the new firmware; the outcome is logged.
 - The module update page shows "Abschluss..." instead of "Update: OK" until the router has reported the result of a module.
 - A module that does not answer at start is logged as "not responding" and left out, instead of being read in with an empty automation list.
@@ -45,6 +58,10 @@
 - Automations triggered by a mode or collective command are no longer duplicated in the target module on each save.
 - An unknown network command no longer repeats the previous command.
 - The configuration pages serve no files outside their folders, accept the HA user header only from the HA network, refuse actions triggered by foreign web pages, and answer each network client on its own connection.
+
+## [3.6.4] — 2026-09-21
+
+### Fixed
 - A router answer that never arrived, arrived corrupted, or belonged to a different command is now named in the log instead of being processed as if it were data - until now the hub could work with invented values and say nothing. Everything else behaves exactly as before.
 - A command the router rejects is logged with the reason it gave.
 - A failed command no longer leaves the hub blocked: Home Assistant keeps working instead of losing every entity until a restart.
@@ -63,17 +80,6 @@
 - The log speaks English again at every level: module faults and the new-firmware notice are put into words where they are shown, so the interface stays German.
 - Messages about sending, about a refused restore and about a failed file copy are English in the log.
 ### Changed
-- A failed module update logs where the router gave up (its ISP state: level, retries, errors, bytes sent).
-- "Modul aus dem Update-Modus holen" (system settings) restarts any module address, also one missing from the read-in, and shows whether the module confirmed it.
-- A BT bridge found in the network is shown only once a module of this router reports it, so a second hub in the same network no longer picks up another hub's bridge.
-- A BT bridge client that gives no status (bridge switched off or removed) is asked every 10 minutes instead of every minute.
-- During a BT bridge update Home Assistant keeps working: the router is held only for the few short commands, not for the whole update.
-- A lost switch to server mode is sent again; BT bridge queries are skipped without confirmed server mode instead of waiting 10 s, bridge commands switch silently, and counter resets log at debug.
-- BT bridge firmware 1.3.0 is shipped.
-- The BT bridge refresh button asks status and counters in one silent server-mode switch.
-- BT bridge page: per client a "Kommunikation" row (slow, retried, unanswered in %) without the request count; first router status only in the debug log.
-- Switching the router to server mode waits only until the router reports it, instead of a fixed second.
-- BT bridge masters are found by mDNS only and need no file of their own; the entry by IP address is gone.
 - A page is no longer kept by the browser, so going back and pressing the same button acts again instead of answering from the first result.
 - The message after a configuration upload is German, like the page it appears on.
 - A popup stays centred on the screen, but on a window wider than the page it goes no further right than the middle of the header and footer, instead of sitting off to the side.
