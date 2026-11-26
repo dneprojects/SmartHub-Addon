@@ -1,5 +1,16 @@
 # Changelog
 
+## [3.6.6] — 2026-11-26
+
+### Added
+- System settings: "Speicheradresse von Modul auslesen" opens a popup that reads 24 bytes at a time from a module's RAM, XRAM, external memory or EEPROM; each reading adds one line with address and values to a log that can be copied or downloaded.
+
+### Changed
+- Bundled SC Touch app 1.4.8 (replaces 1.3.1): new wake words with less CPU load, automatic button backlight, one update dialog for app and module firmware, and display and LED brightness follow the room light again.
+
+### Fixed
+- As a Home Assistant app the hub asks the Supervisor for its app name again when it did not answer at start; before, the SC Touch app update stayed in the wrong folder until a restart.
+
 ## [3.6.5] — 2026-11-24
 
 ### Added
