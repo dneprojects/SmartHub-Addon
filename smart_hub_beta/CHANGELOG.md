@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+- Bundled SC Touch app 1.4.8 (replaces 1.3.1): new wake words with less CPU load, automatic button backlight, one update dialog for app and module firmware, and display and LED brightness follow the room light again.
+
 ## [3.6.5] — 2026-11-24
 
 ### Added
