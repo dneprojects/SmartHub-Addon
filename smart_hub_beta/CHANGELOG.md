@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [3.6.7] — 2026-11-27
 
 ### Fixed
 - As a Home Assistant app the hub provides the SC Touch app for the panels at every hub of that Home Assistant, also without a panel at itself.
