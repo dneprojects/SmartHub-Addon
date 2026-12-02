@@ -1,5 +1,19 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+- System settings: "Kopplung mit Home Assistant" shows whether the hub is paired and resets the pairing.
+
+### Security
+- The debug log no longer contains the Home Assistant token sent by the integration; long command data and responses are shortened there.
+- As a Home Assistant app the hub signs in to Home Assistant only with the app's own access and no longer accepts or keeps a token sent over the network; a token stored by an earlier version is deleted.
+- As a Home Assistant app the hub accepts connections to its interface for Home Assistant only from its own machine; other devices in the network are refused.
+- As a Home Assistant app the hub pairs with the Habitron integration on its own and from then on accepts only signed commands; an older integration keeps working until then and Home Assistant shows a notice to update it.
+
+### Removed
+- Forwarding of commands between hubs over the network.
+
 ## [3.6.7] — 2026-11-27
 
 ### Fixed
