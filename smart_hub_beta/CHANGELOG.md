@@ -5,6 +5,9 @@
 ### Added
 - System settings: "Kopplung mit Home Assistant" shows whether the hub is paired and resets the pairing.
 
+### Fixed
+- System settings: the "Zurücksetzen" button of "Kopplung mit Home Assistant" has the size of the other buttons.
+
 ### Security
 - The debug log no longer contains the Home Assistant token sent by the integration; long command data and responses are shortened there.
 - As a Home Assistant app the hub signs in to Home Assistant only with the app's own access and no longer accepts or keeps a token sent over the network; a token stored by an earlier version is deleted.
