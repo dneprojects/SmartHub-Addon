@@ -6,6 +6,7 @@
 - System settings: "Kopplung mit Home Assistant" shows whether the hub is paired and resets the pairing.
 
 ### Fixed
+- A module that did not answer at start no longer breaks the module status for Home Assistant; before, the integration refused to set up with "incomplete module inventory".
 - System settings: the "Zurücksetzen" button of "Kopplung mit Home Assistant" has the size of the other buttons.
 
 ### Security
