@@ -1,12 +1,17 @@
 # Changelog
 
+## [3.6.9] — 2026-12-05
+
+### Fixed
+- The module status for Home Assistant states its real block length; with exactly 23 or 46 modules the integration refused to set up with "incomplete module inventory".
+
 ## [3.6.8] — 2026-12-05
 
 ### Added
 - System settings: "Kopplung mit Home Assistant" shows whether the hub is paired and resets the pairing.
 
 ### Fixed
-- A module that did not answer at start no longer breaks the module status for Home Assistant; before, the integration refused to set up with "incomplete module inventory".
+- The module status leaves out a module the router lists but the hub has not read in, instead of a lone length byte. (This did not fix the "incomplete module inventory" error, see the next version.)
 - System settings: the "Zurücksetzen" button of "Kopplung mit Home Assistant" has the size of the other buttons.
 
 ### Security
