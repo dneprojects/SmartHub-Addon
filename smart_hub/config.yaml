@@ -1,7 +1,7 @@
 ---
 name: "Smart Hub"
 description: "Habitron Smart Hub as Home Assistant App"
-version: "3.6.7"
+version: "3.6.8"
 slug: smart_hub
 arch:
   - aarch64
@@ -12,6 +12,8 @@ init: false
 full_access: false
 hassio_api: true
 homeassistant_api: true
+discovery:
+  - habitron
 host_network: true
 map: [addon_config:rw, share:rw]
 devices: ["dev/serial0"]
