@@ -1,6 +1,6 @@
 # Changelog
 
-## [Unreleased]
+## [3.6.8] — 2026-12-05
 
 ### Added
 - System settings: "Kopplung mit Home Assistant" shows whether the hub is paired and resets the pairing.
