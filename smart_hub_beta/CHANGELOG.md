@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+- Bundled SC Touch app 1.4.9 (replaces 1.4.8): the Home Assistant address in the settings shows the address found by the search and applies a typed one only when the input is finished; the button backlight goes off only after the display has dimmed.
+
 ## [3.6.9] — 2026-12-05
 
 ### Fixed
