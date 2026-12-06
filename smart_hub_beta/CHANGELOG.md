@@ -6,6 +6,9 @@
 - Bundled SC Touch app 1.5.1 (replaces 1.4.8): the Home Assistant address in the settings shows the address found by the search and applies a typed one only when the input is finished; the button backlight goes off only after the display has dimmed.
 - SC Touch app 1.5.1: announcements play one after the other (e.g. chime, then text), completely from the first syllable, and report their end to Home Assistant; a second announcement no longer stays silent.
 
+### Fixed
+- Reading the module faults no longer switches the router out of operating mode; with a faulty module, Home Assistant asked for them every 10 s, and each time module-to-module links and events paused briefly.
+
 ## [3.6.9] — 2026-12-05
 
 ### Fixed
