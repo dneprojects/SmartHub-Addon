@@ -11,6 +11,7 @@
 
 ### Fixed
 - Reading the module faults no longer switches the router out of operating mode; with a faulty module, Home Assistant asked for them every 10 s, and each time module-to-module links and events paused briefly.
+- A module fault that was only present while the hub read in the installation no longer stays displayed until the next restart; it now disappears as soon as the router reports no system fault.
 
 ## [3.6.9] — 2026-12-05
 
