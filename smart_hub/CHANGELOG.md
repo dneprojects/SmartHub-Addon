@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.7.0] — 2026-12-07
+
+### Changed
+- SC Touch app 1.5.4 (requires Habitron integration 3.4.9):
+  - Announcements play reliably.
+  - Wake word selectable in Home Assistant.
+  - Voice start waits for running announcements.
+  - "Sign in" button in the settings.
+
+### Fixed
+- Reading module faults no longer interrupts operation.
+- Outdated module faults are cleared.
+
 ## [3.6.9] — 2026-12-05
 
 ### Fixed
