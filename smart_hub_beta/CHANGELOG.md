@@ -1,17 +1,17 @@
 # Changelog
 
-## [Unreleased]
+## [3.7.0] — 2026-12-07
 
 ### Changed
-- Bundled SC Touch app 1.5.4 (replaces 1.4.8): the Home Assistant address in the settings shows the address found by the search and applies a typed one only when the input is finished; the button backlight goes off only after the display has dimmed.
-- SC Touch app 1.5.1: announcements play one after the other (e.g. chime, then text), completely from the first syllable, and report their end to Home Assistant; a second announcement no longer stays silent.
-- SC Touch app 1.5.2: the wake word can be chosen in Home Assistant; the panel reports its wake words and a change made on the panel.
-- SC Touch app 1.5.3: a voice start from Home Assistant waits until announcements have ended; a failed voice start closes the listening state.
-- SC Touch app 1.5.4: a "Sign in" button next to the Home Assistant address lets you correct a wrong login; a panel user not allowed by Home Assistant is retried with growing pauses up to 60 s.
+- SC Touch app 1.5.4 (requires Habitron integration 3.4.9):
+  - Announcements play reliably.
+  - Wake word selectable in Home Assistant.
+  - Voice start waits for running announcements.
+  - "Sign in" button in the settings.
 
 ### Fixed
-- Reading the module faults no longer switches the router out of operating mode; with a faulty module, Home Assistant asked for them every 10 s, and each time module-to-module links and events paused briefly.
-- A module fault that was only present while the hub read in the installation no longer stays displayed until the next restart; it now disappears as soon as the router reports no system fault.
+- Reading module faults no longer interrupts operation.
+- Outdated module faults are cleared.
 
 ## [3.6.9] — 2026-12-05
 
