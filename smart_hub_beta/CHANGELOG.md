@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+- Installer mode applies per user: setup and diagnosis pages open only for the installer.
+
 ## [3.7.0] — 2026-12-07
 
 ### Changed
