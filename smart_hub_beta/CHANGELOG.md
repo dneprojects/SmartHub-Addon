@@ -1,5 +1,19 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+- Configurator in the common Habitron look (Habitron UI 0.24.0): cards, picture tiles, dialogs; also on phones.
+- Questions before deleting or resetting.
+- Firmware update: modules chosen as tiles; the page is locked while the update runs.
+- "?" opens the matching chapter of the documentation beside the page.
+
+### Fixed
+- Firmware update shows its progress again.
+- Router page opens again with an unknown router mode.
+- Smart Configurator for Windows: router and module pages open again.
+- Module settings keep the name of the night light.
+
 ## [3.7.1] — 2026-12-08
 
 ### Changed
