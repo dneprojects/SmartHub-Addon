@@ -1,9 +1,14 @@
 # Changelog
 
-## [Unreleased]
+## [3.7.1] — 2026-12-08
 
 ### Changed
-- Installer mode applies per user: setup and diagnosis pages open only for the installer.
+- SC Touch app 1.5.10:
+  - Voice commands from a distance are recorded completely.
+  - Announcements no longer trigger the wake word.
+  - Wake word recordings can be sent to Home Assistant (off by default, requires integration 3.4.10).
+- Setup and diagnosis pages only for the installer.
+- Ready for Home Assistant 2026.12.
 
 ## [3.7.0] — 2026-12-07
 
