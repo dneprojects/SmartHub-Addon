@@ -3,7 +3,8 @@
 ## [Unreleased]
 
 ### Changed
-- Configurator in the common Habitron look (Habitron UI 0.33.0): cards, picture tiles, dialogs; also on phones.
+- Documentation rewritten as one handbook in the common Habitron look, with current pictures, path, search, contents and glossary; the help (?, F1) opens at the section of the page, the step or the dialog.
+- Configurator in the common Habitron look (Habitron UI 0.38.0): cards, picture tiles, dialogs; also on phones.
 - Start, documentation, licence and message pages in the common look; the log file button sits in the action bar.
 - System settings: fields, states and buttons of one width in columns.
 - Hub, router, module and setup pages: the photo stands in the page head, the cards use the full width.
@@ -31,6 +32,13 @@
 - Restoring a configuration: one line with the local backups and "Eigene Datei …", then "Laden"; also for modules and in the setup.
 - Action bar: "Konfigurationsdatei" is now "Sicherung"; on phones a long button label gets a smaller font instead of being cut.
 - File dialogs without a list (no local backups, everything up to date, setup) show a field that opens the file choice instead of an almost empty list.
+- Module settings, counters: number field and buttons have the same height.
+- Automations: a double click (double tap) on a rule opens it for editing.
+- Table headers dark with white text, also the repeated module headers of the external automations.
+- Sortable columns show one small triangle beside the label (no second mark).
+- Automations: arrow keys move through the rules, Enter opens the chosen one.
+- Automations: the delete dialog names the chosen rule again and also opens for the last rule; "Neu" for external rules takes the chosen one as template.
+- Abbruch (also Escape) reports "Änderungen verworfen" only when something was changed.
 
 ### Fixed
 - Firmware update shows its progress again.
