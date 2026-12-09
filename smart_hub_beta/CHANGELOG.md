@@ -3,7 +3,27 @@
 ## [Unreleased]
 
 ### Changed
-- Configurator in the common Habitron look (Habitron UI 0.24.0): cards, picture tiles, dialogs; also on phones.
+- Configurator in the common Habitron look (Habitron UI 0.31.2): cards, picture tiles, dialogs; also on phones.
+- Start, documentation, licence and message pages in the common look; the log file button sits in the action bar.
+- System settings: fields, states and buttons of one width in columns.
+- Hub, router, module and setup pages: the photo stands in the page head, the cards use the full width.
+- Module table: "Übernehmen" is active only after a change.
+- Settings: "Speichern" is active only after a change; a click on a step chip jumps to that step and keeps the entries.
+- Updates dialog: the firmware choice stays visible, disabled when up to date; on phones the file name fits, "Laden" below it.
+- Automations: a click on a row selects it, the selected row is marked; step chips open their page; "Speichern" and "Übernehmen" are active only after a change.
+- Page head: the photo stands at the right edge, larger.
+- Action bar: all buttons in the same font.
+- Paging through the pages at the page edge (wheel, swipe, arrow keys) as in all Habitron apps; step pages do not page.
+- Side menu in install mode: the habitron logo stands at the foot of the menu again.
+- Smart Key protocol: "Protokoll löschen" asks first; dates stay on one line.
+- Module test, forward table and router log show the side menu; during a module test it is locked until "Modultest beenden".
+- Communication test: legend of the column abbreviations under the table.
+- BT bridges: status as a list, settings as form rows; also on phones.
+- New and edited automations: trigger, condition and action as form rows; full width on phones, no scroll bar in the card.
+- Forward table and router log: router photo in the page head.
+- Communication test: table, legend and button keep their distance.
+- BT bridges: the password eye of the common Habitron look.
+- Tables in the Habitron look: module test, communication test, forward table, Smart Key log, licences.
 - Questions before deleting or resetting.
 - Firmware update: modules chosen as tiles; the page is locked while the update runs.
 - "?" opens the matching chapter of the documentation beside the page.
@@ -13,6 +33,7 @@
 - Router page opens again with an unknown router mode.
 - Smart Configurator for Windows: router and module pages open again.
 - Module settings keep the name of the night light.
+- Buttons of the action bar centred under the cards on hub, router and module pages.
 
 ## [3.7.1] — 2026-12-08
 
