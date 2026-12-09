@@ -4,7 +4,7 @@
 
 ### Changed
 - Documentation rewritten as one handbook in the common Habitron look, with current pictures, path, search, contents and glossary; the help (?, F1) opens at the section of the page, the step or the dialog.
-- Configurator in the common Habitron look (Habitron UI 0.47.0): cards, picture tiles, dialogs; also on phones.
+- Configurator in the common Habitron look (Habitron UI 0.50.7): cards, picture tiles, dialogs; also on phones.
 - Start, documentation, licence and message pages in the common look; the log file button sits in the action bar.
 - System settings: fields, states and buttons of one width in columns.
 - Hub, router, module and setup pages: the photo stands in the page head, the cards use the full width.
@@ -38,6 +38,10 @@
 - Sortable columns show one small triangle beside the label (no second mark).
 - Automations: arrow keys move through the rules, Enter opens the chosen one.
 - Automation editor: trigger, condition and action each in a box of their own; on phones the label stands above the fields, with equal room left and right.
+- Hub page: Software, Hardware and Netzwerk each in a card of their own, as on the router page.
+- Fields as slim as buttons; anlegen and entfernen equally wide beside a number field; brightness unit lx beside its field; ticks and radios as close to their text as elsewhere.
+- Kommunikation testen: abbreviations folded under the table; Neu laden in the action bar.
+- Automation lists: short conditions stay on one line, columns as in the other tables; the step chip „Lokal“ no longer shows the firmware tooltip.
 - Buttons in warm grey instead of red; the main button dark grey.
 - Keyboard focus on a button shows as a short bar below its label; a dialog marks the button it opens on.
 - Settings: Enter in a field no longer jumps to another step; in the Nr field it presses "anlegen".
@@ -48,6 +52,7 @@
 - Automations: the delete dialog names the chosen rule again and also opens for the last rule; "Neu" for external rules takes the chosen one as template.
 
 ### Fixed
+- Automation lists: a sorted list keeps every rule under its own module; before, a rule could move under another module and open with a different triggering module.
 - Firmware update shows its progress again.
 - Router page opens again with an unknown router mode.
 - Smart Configurator for Windows: router and module pages open again.
