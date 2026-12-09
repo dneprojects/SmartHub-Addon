@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Changed
+- System documentation (Dokumentation erzeugen) in the Habitron look: title band, one card per part, tables as in the app; prints one part per page.
 - Start page: tiles to Hub, Router, Module and Dokumentation above the support card; on the PC without the Hub tile.
 - Dialog Systemkonfiguration is called "Systemkonfiguration und Backup"; its part "Konfiguration sichern (Backup)".
 - Modul anlegen: the module type part of the serial number stands fixed in front of the field; only the rest is typed.
@@ -56,6 +57,7 @@
 - Automations: the delete dialog names the chosen rule again and also opens for the last rule; "Neu" for external rules takes the chosen one as template.
 
 ### Fixed
+- System documentation: file store in GB with the right share in use; "Seriennr." spelt right.
 - Tables: a column that does not sort shows no sort arrow; the pick-all tick sits above the ticks below it.
 - Automation lists: a sorted list keeps every rule under its own module; before, a rule could move under another module and open with a different triggering module.
 - Firmware update shows its progress again.
