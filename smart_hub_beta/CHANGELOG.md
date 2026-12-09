@@ -4,7 +4,7 @@
 
 ### Changed
 - Documentation rewritten as one handbook in the common Habitron look, with current pictures, path, search, contents and glossary; the help (?, F1) opens at the section of the page, the step or the dialog.
-- Configurator in the common Habitron look (Habitron UI 0.42.0): cards, picture tiles, dialogs; also on phones.
+- Configurator in the common Habitron look (Habitron UI 0.47.0): cards, picture tiles, dialogs; also on phones.
 - Start, documentation, licence and message pages in the common look; the log file button sits in the action bar.
 - System settings: fields, states and buttons of one width in columns.
 - Hub, router, module and setup pages: the photo stands in the page head, the cards use the full width.
@@ -38,6 +38,8 @@
 - Sortable columns show one small triangle beside the label (no second mark).
 - Automations: arrow keys move through the rules, Enter opens the chosen one.
 - Automation editor: trigger, condition and action each in a box of their own; on phones the label stands above the fields, with equal room left and right.
+- Buttons in warm grey instead of red; the main button dark grey.
+- Keyboard focus on a button shows as a short bar below its label; a dialog marks the button it opens on.
 - Settings: Enter in a field no longer jumps to another step; in the Nr field it presses "anlegen".
 - Labels of keys, LEDs, direct commands and messages on the Smart Controller Touch: one field of 32 characters (two lines only on Smart Controller XL and Mini).
 - Abbruch asks "Änderungen verwerfen?" while something is changed (also on an earlier step); "Zurück" keeps the changes. No message after.
