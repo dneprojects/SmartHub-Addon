@@ -3,7 +3,7 @@
 ## [Unreleased]
 
 ### Changed
-- Configurator in the common Habitron look (Habitron UI 0.32.0): cards, picture tiles, dialogs; also on phones.
+- Configurator in the common Habitron look (Habitron UI 0.33.0): cards, picture tiles, dialogs; also on phones.
 - Start, documentation, licence and message pages in the common look; the log file button sits in the action bar.
 - System settings: fields, states and buttons of one width in columns.
 - Hub, router, module and setup pages: the photo stands in the page head, the cards use the full width.
@@ -29,6 +29,8 @@
 - "?" opens the matching chapter of the documentation beside the page.
 - Updates dialog: one line each for router and modules, firmware choice and "Laden"; an own file is chosen in the same list.
 - Restoring a configuration: one line with the local backups and "Eigene Datei …", then "Laden"; also for modules and in the setup.
+- Action bar: "Konfigurationsdatei" is now "Sicherung"; on phones a long button label gets a smaller font instead of being cut.
+- File dialogs without a list (no local backups, everything up to date, setup) show a field that opens the file choice instead of an almost empty list.
 
 ### Fixed
 - Firmware update shows its progress again.
