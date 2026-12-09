@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Changed
+- The old PDF handbooks (documentation.pdf, setup.pdf, ha_basics.pdf) are gone; the handbook in the app replaces them.
 - System documentation (Dokumentation erzeugen) in the Habitron look: title band, one card per part, tables as in the app; prints one part per page.
 - Start page: tiles to Hub, Router, Module and Dokumentation above the support card; on the PC without the Hub tile.
 - Start page: tiles Einrichten, Einstellungen and Diagnose for those who have these pages in the menu.
