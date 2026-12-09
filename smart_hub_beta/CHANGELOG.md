@@ -3,8 +3,12 @@
 ## [Unreleased]
 
 ### Changed
+- Start page: tiles to Hub, Router, Module and Dokumentation above the support card; on the PC without the Hub tile.
+- Dialog Systemkonfiguration is called "Systemkonfiguration und Backup"; its part "Konfiguration sichern (Backup)".
+- Modul anlegen: the module type part of the serial number stands fixed in front of the field; only the rest is typed.
+- Tables sort with the library (tablesort gone): license lists and event log dates now sort too, Module verwalten sorts by the entered address.
 - Documentation rewritten as one handbook in the common Habitron look, with current pictures, path, search, contents and glossary; the help (?, F1) opens at the section of the page, the step or the dialog.
-- Configurator in the common Habitron look (Habitron UI 0.50.7): cards, picture tiles, dialogs; also on phones.
+- Configurator in the common Habitron look (Habitron UI 0.52.1): cards, picture tiles, dialogs; also on phones.
 - Start, documentation, licence and message pages in the common look; the log file button sits in the action bar.
 - System settings: fields, states and buttons of one width in columns.
 - Hub, router, module and setup pages: the photo stands in the page head, the cards use the full width.
@@ -52,6 +56,7 @@
 - Automations: the delete dialog names the chosen rule again and also opens for the last rule; "Neu" for external rules takes the chosen one as template.
 
 ### Fixed
+- Tables: a column that does not sort shows no sort arrow; the pick-all tick sits above the ticks below it.
 - Automation lists: a sorted list keeps every rule under its own module; before, a rule could move under another module and open with a different triggering module.
 - Firmware update shows its progress again.
 - Router page opens again with an unknown router mode.
