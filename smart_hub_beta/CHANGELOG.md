@@ -4,7 +4,7 @@
 
 ### Changed
 - Documentation rewritten as one handbook in the common Habitron look, with current pictures, path, search, contents and glossary; the help (?, F1) opens at the section of the page, the step or the dialog.
-- Configurator in the common Habitron look (Habitron UI 0.38.0): cards, picture tiles, dialogs; also on phones.
+- Configurator in the common Habitron look (Habitron UI 0.42.0): cards, picture tiles, dialogs; also on phones.
 - Start, documentation, licence and message pages in the common look; the log file button sits in the action bar.
 - System settings: fields, states and buttons of one width in columns.
 - Hub, router, module and setup pages: the photo stands in the page head, the cards use the full width.
@@ -37,8 +37,13 @@
 - Table headers dark with white text, also the repeated module headers of the external automations.
 - Sortable columns show one small triangle beside the label (no second mark).
 - Automations: arrow keys move through the rules, Enter opens the chosen one.
+- Automation editor: trigger, condition and action each in a box of their own; on phones the label stands above the fields, with equal room left and right.
+- Settings: Enter in a field no longer jumps to another step; in the Nr field it presses "anlegen".
+- Labels of keys, LEDs, direct commands and messages on the Smart Controller Touch: one field of 32 characters (two lines only on Smart Controller XL and Mini).
+- Abbruch asks "Änderungen verwerfen?" while something is changed (also on an earlier step); "Zurück" keeps the changes. No message after.
+- Lists with an add row (e.g. flags): gap between the table and the row below it.
+- Times in tables (e.g. roller shutter travel time): narrower field, the unit beside it.
 - Automations: the delete dialog names the chosen rule again and also opens for the last rule; "Neu" for external rules takes the chosen one as template.
-- Abbruch (also Escape) reports "Änderungen verworfen" only when something was changed.
 
 ### Fixed
 - Firmware update shows its progress again.
