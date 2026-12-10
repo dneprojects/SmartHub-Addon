@@ -72,6 +72,18 @@
 - Module settings keep the name of the night light.
 - Module settings: a second click on a step chip no longer ends in an error.
 - Buttons of the action bar centred under the cards on hub, router and module pages.
+- Automation editor: a new rule can be taken over unchanged, e.g. a copy onto another module.
+- Automation editor: Enter in a field takes the rule over instead of cancelling it.
+- New external rule: "Weiter" only with a module chosen; before, it deleted the selected rule.
+- Smart Configurator on the PC: "Updates" on the start page opens its dialog again.
+- Smart Key: the step Fingerabdrücke only with users; before, it ended in an error.
+- Smart Key: a removed fingerprint can be saved.
+- Smart Key: teaching a finger no longer asks to discard changes and no longer locks the page.
+- Smart Sensor: as outdoor sensor the temperature control row is hidden again; saving shows its progress.
+- Messages: a new message is no longer proposed with a reserved number 51–100.
+- Counters and logic functions: Enter in the dialog creates the entry instead of an error page.
+- Swiping and arrow keys keep working after keeping changes in the "Änderungen verwerfen?" question.
+- Forwarding table: initialising is protected against a repeated request.
 
 ## [3.7.1] — 2026-12-08
 
