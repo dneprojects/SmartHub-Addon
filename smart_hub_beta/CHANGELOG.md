@@ -80,6 +80,7 @@
 - Smart Configurator on the PC: "Updates" on the start page opens its dialog again.
 - Smart Key: the step Fingerabdrücke only with users; before, it ended in an error.
 - Smart Key: a removed or newly taught fingerprint can be saved.
+- Smart Key: the event log page shows the menu.
 - Smart Key: teaching a finger no longer asks to discard changes and no longer locks the page.
 - Smart Sensor: as outdoor sensor the temperature control row is hidden again; saving shows its progress.
 - Messages: a new message is no longer proposed with a reserved number 51–100.
