@@ -3,6 +3,8 @@
 ## [Unreleased]
 
 ### Changed
+- Router testen: second card Router warten with Diagnose-Log, Weiterleitungstabelle (read, initialise) and Neustart; log and forwarding table left the system settings. Communication legend in three columns on the PC.
+- Einrichten and Diagnose: a picture tile per sub page, its description below.
 - The old PDF handbooks (documentation.pdf, setup.pdf, ha_basics.pdf) are gone; the handbook in the app replaces them.
 - System documentation (Dokumentation erzeugen) in the Habitron look: title band, one card per part, tables as in the app; prints one part per page.
 - Start page: tiles to Hub, Router, Module and Dokumentation above the support card; on the PC without the Hub tile.
