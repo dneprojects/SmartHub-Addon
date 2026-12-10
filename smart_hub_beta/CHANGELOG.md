@@ -3,6 +3,8 @@
 ## [Unreleased]
 
 ### Changed
+- Smart Key, Benutzerverwaltung: columns Benutzer, Beschriftung, Zugang, Bearbeiten, Entfernen.
+- Tables: the column of the ticks to remove entries is called Entfernen (was Auswahl).
 - Router testen: second card Router warten with Diagnose-Log, Weiterleitungstabelle (read, initialise) and Neustart; log and forwarding table left the system settings. Communication legend in three columns on the PC.
 - Einrichten and Diagnose: a picture tile per sub page, its description below.
 - The old PDF handbooks (documentation.pdf, setup.pdf, ha_basics.pdf) are gone; the handbook in the app replaces them.
@@ -77,7 +79,7 @@
 - New external rule: "Weiter" only with a module chosen; before, it deleted the selected rule.
 - Smart Configurator on the PC: "Updates" on the start page opens its dialog again.
 - Smart Key: the step Fingerabdrücke only with users; before, it ended in an error.
-- Smart Key: a removed fingerprint can be saved.
+- Smart Key: a removed or newly taught fingerprint can be saved.
 - Smart Key: teaching a finger no longer asks to discard changes and no longer locks the page.
 - Smart Sensor: as outdoor sensor the temperature control row is hidden again; saving shows its progress.
 - Messages: a new message is no longer proposed with a reserved number 51–100.
