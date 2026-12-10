@@ -81,6 +81,8 @@
 - Smart Key: the step Fingerabdrücke only with users; before, it ended in an error.
 - Smart Key: a removed or newly taught fingerprint can be saved.
 - Smart Key: the event log page shows the menu.
+- Smart Key: the event log shows all entries, not only the first 16.
+- Smart Key: Protokoll sichern no longer ends in a server error; an entry with an invalid time stamp reads "ungültig".
 - Smart Key: teaching a finger no longer asks to discard changes and no longer locks the page.
 - Smart Sensor: as outdoor sensor the temperature control row is hidden again; saving shows its progress.
 - Messages: a new message is no longer proposed with a reserved number 51–100.
