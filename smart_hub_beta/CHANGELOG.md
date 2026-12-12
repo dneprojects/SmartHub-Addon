@@ -12,6 +12,7 @@
 - Start page: tiles to Hub, Router, Module and Dokumentation above the support card; on the PC without the Hub tile.
 - Start page: tiles Einrichten, Einstellungen and Diagnose for those who have these pages in the menu.
 - Handbook: the chapters Inbetriebnahme, Einrichten, Systemeinstellungen and Diagnose only in installer mode; the Einrichtung guide too.
+- Handbook: pictures outside the installer chapters show the menu without Einrichten, Einstellungen and Diagnose.
 - Dialog Systemkonfiguration is called "Systemkonfiguration und Backup"; its part "Konfiguration sichern (Backup)".
 - Modul anlegen: the module type part of the serial number stands fixed in front of the field; only the rest is typed.
 - Tables sort with the library (tablesort gone): license lists and event log dates now sort too, Module verwalten sorts by the entered address.
