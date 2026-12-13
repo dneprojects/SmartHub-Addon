@@ -1,7 +1,7 @@
 ---
 name: "Smart Hub (Beta)"
 description: "Habitron Smart Hub as Home Assistant App"
-version: "4.0.0-beta.181"
+version: "4.0.0-beta.183"
 slug: smart_hub_beta
 arch:
   - aarch64

@@ -1,5 +1,15 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+
+- Smart Key: „ekey prüfen“ on the module page shows finger numbering, ekey reader version and whether the taught fingers match
+
+### Fixed
+
+- Smart Key: deleting a user removes all of its fingers from the ekey reader
+
 ## [4.0.0] — 2026-12-13
 
 ### Changed
