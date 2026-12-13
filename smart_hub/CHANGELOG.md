@@ -1,5 +1,19 @@
 # Changelog
 
+## [4.0.1] — 2026-12-13
+
+### Added
+- Smart Key: "ekey prüfen" in Diagnose shows finger numbering, ekey reader and how many taught fingers the reader holds.
+- Smart Key: the module page shows the ekey reader number.
+
+### Changed
+- Dialogs: the page behind is dimmed; only the dialog's buttons or Escape close it.
+
+### Fixed
+- Smart Key: deleting a user removes all of its fingers from the ekey reader.
+- Smart Key: a finger is added only once the reader has stored it.
+- Smart Key: teach-in time 120 s by default.
+
 ## [4.0.0] — 2026-12-13
 
 ### Changed
