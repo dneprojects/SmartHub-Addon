@@ -4,12 +4,14 @@
 
 ### Added
 
-- Smart Key: „ekey prüfen“ on the module page shows finger numbering, ekey reader version and whether the taught fingers match
+- Smart Key: „ekey prüfen“ in Diagnose (own Smart Key card with pairing) shows finger numbering, ekey reader version and whether the taught fingers match
+- Smart Key: the module page shows the ekey reader number
 
 ### Fixed
 
 - Smart Key: deleting a user removes all of its fingers from the ekey reader
 - Smart Key: a finger is added only once the reader has stored it; a failed teach-in shows a message
+- Smart Key: teach-in time defaults to 120 s (was 15 s), up to 180 s
 
 ## [4.0.0] — 2026-12-13
 
