@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.0.2] — 2026-12-13
+
+### Changed
+- Handbook pictures show the current look.
+
+### Fixed
+- Smart Detect, Smart Nature, Smart Input and Smart Sensor: no false F3 message "Weiterleitungstabelle nicht geheilt".
+
 ## [4.0.1] — 2026-12-13
 
 ### Added
