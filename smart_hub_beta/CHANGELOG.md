@@ -9,6 +9,7 @@
 ### Fixed
 
 - Smart Key: deleting a user removes all of its fingers from the ekey reader
+- Smart Key: a finger is added only once the reader has stored it; a failed teach-in shows a message
 
 ## [4.0.0] — 2026-12-13
 
