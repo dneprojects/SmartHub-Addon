@@ -1,5 +1,26 @@
 # Changelog
 
+## [4.0.0] — 2026-12-13
+
+### Changed
+- Smart Configurator in the common Habitron look: cards, picture tiles, dialogs and tables, also on phones.
+- Start page with tiles for Hub, Router, Module and Dokumentation.
+- New handbook in the app with search, contents and glossary; "?" opens the matching section. The PDF handbooks are gone.
+- System documentation (Dokumentation erzeugen) in the Habitron look.
+- Settings and automations: "Speichern" and "Übernehmen" only after a change; "Abbruch" asks before discarding changes.
+- Automations: a click selects a rule, a double click opens it; arrow keys and Enter work too.
+- All tables sort by their columns, dates included.
+- Updates and restore: firmware or backup chosen from one list; modules for an update chosen as tiles.
+- Paging through the pages with wheel, swipe and arrow keys.
+- Labels on the Smart Controller Touch: one field of 32 characters.
+- Router testen: new card Router warten with diagnose log, forwarding table and restart.
+
+### Fixed
+- Smart Key: the event log shows all entries and can be saved as a file.
+- Smart Configurator for Windows: router and module pages open again.
+- Router page opens with an unknown router mode.
+- System documentation: correct file store size.
+
 ## [3.7.1] — 2026-12-08
 
 ### Changed
