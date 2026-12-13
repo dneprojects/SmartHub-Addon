@@ -1,95 +1,25 @@
 # Changelog
 
-## [Unreleased]
+## [4.0.0] — 2026-12-13
 
 ### Changed
-- Smart Key, Benutzerverwaltung: columns Benutzer, Beschriftung, Zugang, Bearbeiten, Entfernen.
-- Tables: the column of the ticks to remove entries is called Entfernen (was Auswahl).
-- Router testen: second card Router warten with Diagnose-Log, Weiterleitungstabelle (read, initialise) and Neustart; log and forwarding table left the system settings. Communication legend in three columns on the PC.
-- Einrichten and Diagnose: a picture tile per sub page, its description below.
-- The old PDF handbooks (documentation.pdf, setup.pdf, ha_basics.pdf) are gone; the handbook in the app replaces them.
-- System documentation (Dokumentation erzeugen) in the Habitron look: title band, one card per part, tables as in the app; prints one part per page.
-- Start page: tiles to Hub, Router, Module and Dokumentation above the support card; on the PC without the Hub tile.
-- Start page: tiles Einrichten, Einstellungen and Diagnose for those who have these pages in the menu.
-- Handbook: the chapters Inbetriebnahme, Einrichten, Systemeinstellungen and Diagnose only in installer mode; the Einrichtung guide too.
-- Handbook: pictures outside the installer chapters show the menu without Einrichten, Einstellungen and Diagnose.
-- Dialog Systemkonfiguration is called "Systemkonfiguration und Backup"; its part "Konfiguration sichern (Backup)".
-- Modul anlegen: the module type part of the serial number stands fixed in front of the field; only the rest is typed.
-- Tables sort with the library (tablesort gone): license lists and event log dates now sort too, Module verwalten sorts by the entered address.
-- Documentation rewritten as one handbook in the common Habitron look, with current pictures, path, search, contents and glossary; the help (?, F1) opens at the section of the page, the step or the dialog.
-- Configurator in the common Habitron look (Habitron UI 0.52.1): cards, picture tiles, dialogs; also on phones.
-- Start, documentation, licence and message pages in the common look; the log file button sits in the action bar.
-- System settings: fields, states and buttons of one width in columns.
-- Hub, router, module and setup pages: the photo stands in the page head, the cards use the full width.
-- Module table: "Übernehmen" is active only after a change.
-- Settings: "Speichern" is active only after a change; a click on a step chip jumps to that step and keeps the entries.
-- Updates dialog: the firmware choice stays visible, disabled when up to date; on phones the file name fits, "Laden" below it.
-- Automations: a click on a row selects it, the selected row is marked; step chips open their page; "Speichern" and "Übernehmen" are active only after a change.
-- Page head: the photo stands at the right edge, larger.
-- Action bar: all buttons in the same font.
-- Paging through the pages at the page edge (wheel, swipe, arrow keys) as in all Habitron apps; step pages do not page.
-- Side menu in install mode: the habitron logo stands at the foot of the menu again.
-- Smart Key protocol: "Protokoll löschen" asks first; dates stay on one line.
-- Module test, forward table and router log show the side menu; during a module test it is locked until "Modultest beenden".
-- Communication test: legend of the column abbreviations under the table.
-- BT bridges: status as a list, settings as form rows; also on phones.
-- New and edited automations: trigger, condition and action as form rows; full width on phones, no scroll bar in the card.
-- Forward table and router log: router photo in the page head.
-- Communication test: table, legend and button keep their distance.
-- BT bridges: the password eye of the common Habitron look.
-- Tables in the Habitron look: module test, communication test, forward table, Smart Key log, licences.
-- Questions before deleting or resetting.
-- Firmware update: modules chosen as tiles; the page is locked while the update runs.
-- "?" opens the matching chapter of the documentation beside the page.
-- Updates dialog: one line each for router and modules, firmware choice and "Laden"; an own file is chosen in the same list.
-- Restoring a configuration: one line with the local backups and "Eigene Datei …", then "Laden"; also for modules and in the setup.
-- Action bar: "Konfigurationsdatei" is now "Sicherung"; on phones a long button label gets a smaller font instead of being cut.
-- File dialogs without a list (no local backups, everything up to date, setup) show a field that opens the file choice instead of an almost empty list.
-- Module settings, counters: number field and buttons have the same height.
-- Automations: a double click (double tap) on a rule opens it for editing.
-- Table headers dark with white text, also the repeated module headers of the external automations.
-- Sortable columns show one small triangle beside the label (no second mark).
-- Automations: arrow keys move through the rules, Enter opens the chosen one.
-- Automation editor: trigger, condition and action each in a box of their own; on phones the label stands above the fields, with equal room left and right.
-- Hub page: Software, Hardware and Netzwerk each in a card of their own, as on the router page.
-- Fields as slim as buttons; anlegen and entfernen equally wide beside a number field; brightness unit lx beside its field; ticks and radios as close to their text as elsewhere.
-- Kommunikation testen: abbreviations folded under the table; Neu laden in the action bar.
-- Automation lists: short conditions stay on one line, columns as in the other tables; the step chip „Lokal“ no longer shows the firmware tooltip.
-- Buttons in warm grey instead of red; the main button dark grey.
-- Keyboard focus on a button shows as a short bar below its label; a dialog marks the button it opens on.
-- Settings: Enter in a field no longer jumps to another step; in the Nr field it presses "anlegen".
-- Labels of keys, LEDs, direct commands and messages on the Smart Controller Touch: one field of 32 characters (two lines only on Smart Controller XL and Mini).
-- Abbruch asks "Änderungen verwerfen?" while something is changed (also on an earlier step); "Zurück" keeps the changes. No message after.
-- Lists with an add row (e.g. flags): gap between the table and the row below it.
-- Times in tables (e.g. roller shutter travel time): narrower field, the unit beside it.
-- Automations: the delete dialog names the chosen rule again and also opens for the last rule; "Neu" for external rules takes the chosen one as template.
+- Smart Configurator in the common Habitron look: cards, picture tiles, dialogs and tables, also on phones.
+- Start page with tiles for Hub, Router, Module and Dokumentation.
+- New handbook in the app with search, contents and glossary; "?" opens the matching section. The PDF handbooks are gone.
+- System documentation (Dokumentation erzeugen) in the Habitron look.
+- Settings and automations: "Speichern" and "Übernehmen" only after a change; "Abbruch" asks before discarding changes.
+- Automations: a click selects a rule, a double click opens it; arrow keys and Enter work too.
+- All tables sort by their columns, dates included.
+- Updates and restore: firmware or backup chosen from one list; modules for an update chosen as tiles.
+- Paging through the pages with wheel, swipe and arrow keys.
+- Labels on the Smart Controller Touch: one field of 32 characters.
+- Router testen: new card Router warten with diagnose log, forwarding table and restart.
 
 ### Fixed
-- After an update a page could meet the old style sheet from the browser's cache (start page tiles without style); style and scripts are now checked on every load.
-- System documentation: file store in GB with the right share in use; "Seriennr." spelt right.
-- Tables: a column that does not sort shows no sort arrow; the pick-all tick sits above the ticks below it.
-- Automation lists: a sorted list keeps every rule under its own module; before, a rule could move under another module and open with a different triggering module.
-- Firmware update shows its progress again.
-- Router page opens again with an unknown router mode.
+- Smart Key: the event log shows all entries and can be saved as a file.
 - Smart Configurator for Windows: router and module pages open again.
-- Module settings keep the name of the night light.
-- Module settings: a second click on a step chip no longer ends in an error.
-- Buttons of the action bar centred under the cards on hub, router and module pages.
-- Automation editor: a new rule can be taken over unchanged, e.g. a copy onto another module.
-- Automation editor: Enter in a field takes the rule over instead of cancelling it.
-- New external rule: "Weiter" only with a module chosen; before, it deleted the selected rule.
-- Smart Configurator on the PC: "Updates" on the start page opens its dialog again.
-- Smart Key: the step Fingerabdrücke only with users; before, it ended in an error.
-- Smart Key: a removed or newly taught fingerprint can be saved.
-- Smart Key: the event log page shows the menu.
-- Smart Key: the event log shows all entries, not only the first 16.
-- Smart Key: Protokoll sichern no longer ends in a server error; an entry with an invalid time stamp reads "ungültig".
-- Smart Key: teaching a finger no longer asks to discard changes and no longer locks the page.
-- Smart Sensor: as outdoor sensor the temperature control row is hidden again; saving shows its progress.
-- Messages: a new message is no longer proposed with a reserved number 51–100.
-- Counters and logic functions: Enter in the dialog creates the entry instead of an error page.
-- Swiping and arrow keys keep working after keeping changes in the "Änderungen verwerfen?" question.
-- Forwarding table: initialising is protected against a repeated request.
+- Router page opens with an unknown router mode.
+- System documentation: correct file store size.
 
 ## [3.7.1] — 2026-12-08
 
