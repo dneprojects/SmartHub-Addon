@@ -1,5 +1,13 @@
 # Changelog
 
+## [4.0.3] — 2026-12-14
+
+### Security
+- As Home Assistant app the web interface answers only through Home Assistant, on every page.
+
+### Fixed
+- Opening the license table no longer stops the hub for minutes.
+
 ## [4.0.2] — 2026-12-13
 
 ### Changed
