@@ -7,10 +7,15 @@
 - License page: the Alpine card is called "Home Assistant Core – Systempakete (Alpine Linux)"; a new card leads to Home Assistant OS.
 - License page: the integration card is called "Habitron Integration für Home Assistant".
 - License page: Home Assistant OS lists its packages, for the Raspberry Pi 5.
+- Smart Configurator for Windows: finds the router on a USB serial adapter and then works like the app, with diagnosis, module test and updates; without a router it stays a planning tool.
+- Smart Configurator for Windows: own handbook under Dokumentation, for planning a system and commissioning it on the PC, with Habitron's product sheets and wiring forms.
 
 ### Fixed
 - License page: the wait message no longer says the table is being built; it is ready ahead.
 - Smart Configurator for Windows: the license page lists its own software only and opens at once.
+- Firmware update: the module tile shows "Flashen" with its percent.
+- Firmware update: the bar below the tiles shows the progress of all chosen modules together.
+- Firmware update: only the module being flashed has the red frame.
 
 ## [4.0.4] — 2026-12-15
 
