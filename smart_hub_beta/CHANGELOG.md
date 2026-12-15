@@ -1,5 +1,16 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+- License page: each list is a collapsible card, one open at a time.
+- License page and license texts: a close button leads back.
+
+### Fixed
+- Pages without side menu (handbook, licenses, messages) centre their buttons.
+- The license table lists every installed package of the hub, its dependencies included.
+- License lists for Home Assistant Core, OS and the Habitron integration are current (Home Assistant 2026.12.2).
+
 ## [4.0.3] — 2026-12-14
 
 ### Security
