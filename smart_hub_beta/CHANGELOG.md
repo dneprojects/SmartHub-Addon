@@ -1,5 +1,17 @@
 # Changelog
 
+## [Unreleased]
+
+### Changed
+- License page: every list names where its source code is; a closing card offers the source code on request.
+- License page: the Alpine card is called "Home Assistant Core – Systempakete (Alpine Linux)"; a new card leads to Home Assistant OS.
+- License page: the integration card is called "Habitron Integration für Home Assistant".
+- License page: Home Assistant OS lists its packages, for the Raspberry Pi 5.
+
+### Fixed
+- License page: the wait message no longer says the table is being built; it is ready ahead.
+- Smart Configurator for Windows: the license page lists its own software only and opens at once.
+
 ## [4.0.4] — 2026-12-15
 
 ### Changed
