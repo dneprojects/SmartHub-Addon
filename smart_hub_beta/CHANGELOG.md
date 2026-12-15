@@ -1,13 +1,16 @@
 # Changelog
 
-## [Unreleased]
+## [4.0.4] — 2026-12-15
 
 ### Changed
 - License page: each list is a collapsible card, one open at a time.
 - License page and license texts: a close button leads back.
+- Smart Center introduction: new system pictures.
+- New module pictures for Smart Controller Compact and Smart Controller Touch.
+- Home Assistant add-ons are called apps throughout.
 
 ### Fixed
-- Pages without side menu (handbook, licenses, messages) centre their buttons.
+- Pages without side menu (handbook, licenses, messages) centre their buttons under the content, also in wide windows.
 - The license table lists every installed package of the hub, its dependencies included.
 - License lists for Home Assistant Core, OS and the Habitron integration are current (Home Assistant 2026.12.2).
 
