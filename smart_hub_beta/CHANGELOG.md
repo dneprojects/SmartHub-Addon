@@ -4,9 +4,11 @@
 
 ### Added
 - Smart Configurator for Windows: Module verwalten shows the serial numbers; a module not yet in the installation can get another one.
+- Module verwalten on the hub: a module not yet transferred can get another serial number, for one typed wrong.
 - Übertragen: a new module that does not answer is skipped, the others go on.
 - Übertragen says first whether everything is in order or what went wrong; the steps fold out below, and the protocol can be downloaded.
 - The result of Übertragen has a button Erneut übertragen while something is open, such as a module still to be rewired.
+- A serial number pasted with a space, as printed on the module, is taken without it; the hub refuses a number with other characters than letters and digits.
 - After an address change the hub waits for the router to collect from all modules without switching it to operate mode first, which kept the router collecting a minute and filled the log with warnings.
 
 ### Fixed
