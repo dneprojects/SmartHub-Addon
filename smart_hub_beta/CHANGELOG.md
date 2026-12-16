@@ -6,6 +6,7 @@
 - Smart Configurator for Windows: Module verwalten shows the serial numbers; a module not yet in the installation can get another one.
 - Übertragen: a new module that does not answer is skipped, the others go on.
 - Übertragen says first whether everything is in order or what went wrong; the steps fold out below, and the protocol can be downloaded.
+- The result of Übertragen has a button Erneut übertragen while something is open, such as a module still to be rewired.
 
 ### Fixed
 - Handbook: the product sheets open in the browser instead of showing a server error.
@@ -30,6 +31,10 @@
 - Changing an address by serial number also reaches a module the router no longer lists, and no longer takes another module off that list.
 - Adresse anlegen waits until the router has reached the module; reading it in at once failed, with an English error text.
 - Bundled firmware updated: SC Touch RMT v6.0 rev 0d, RC Compact RMK v4.6 rev 0a; both always react to an address change by serial number, the SC Touch reads its new temperature and humidity sensor.
+- Firmware update: the button that starts it is called Flashen instead of Übertragen.
+- Übertragen waits until the router has read all modules again, up to 60 seconds; a single new module was reported as "Router gibt keine Auskunft".
+- Reading in modules and restarting the router wait as long as the router needs (up to 60 seconds) instead of a fixed time.
+- Übertragen: a new module that could not be checked or read in stays marked, and the next Übertragen sends its settings and automations.
 
 ## [4.0.5] — 2026-12-16
 
