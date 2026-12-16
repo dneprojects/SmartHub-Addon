@@ -27,6 +27,8 @@
 - Switching the router to server mode waits a second again, so the modules are ready too: address changes, settings, automations and heating/cooling from Home Assistant could be refused.
 - Module verwalten: between Übernehmen and Übertragen a moved module no longer takes over the live data of the one still on its new address.
 - Automations the module refused are no longer shown as if they were in the module.
+- Changing an address by serial number also reaches a module the router no longer lists, and no longer takes another module off that list.
+- Adresse anlegen waits until the router has reached the module; reading it in at once failed, with an English error text.
 
 ## [4.0.5] — 2026-12-16
 
