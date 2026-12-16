@@ -29,6 +29,7 @@
 - Automations the module refused are no longer shown as if they were in the module.
 - Changing an address by serial number also reaches a module the router no longer lists, and no longer takes another module off that list.
 - Adresse anlegen waits until the router has reached the module; reading it in at once failed, with an English error text.
+- Bundled firmware updated: SC Touch RMT v6.0 rev 0d, RC Compact RMK v4.6 rev 0a; both always react to an address change by serial number, the SC Touch reads its new temperature and humidity sensor.
 
 ## [4.0.5] — 2026-12-16
 
