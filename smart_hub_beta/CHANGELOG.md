@@ -2,26 +2,49 @@
 
 ## [Unreleased]
 
-### Changed
-- License page: every list names where its source code is; a closing card offers the source code on request.
-- License page: the Alpine card is called "Home Assistant Core – Systempakete (Alpine Linux)"; a new card leads to Home Assistant OS.
-- License page: the integration card is called "Habitron Integration für Home Assistant".
-- License page: Home Assistant OS lists its packages, for the Raspberry Pi 5.
-- Smart Configurator for Windows: finds the router on a USB serial adapter and then works like the app, with diagnosis, module test and updates; without a router it stays a planning tool.
-- Smart Configurator for Windows: when planning without a router, areas, groups, flags and collective commands can be set in the router settings and are kept, also before the first module.
-- Smart Configurator for Windows: own handbook under Dokumentation, for planning a system and commissioning it on the PC, with Habitron's product sheets and wiring forms.
+### Added
+- Smart Configurator for Windows: Module verwalten shows the serial numbers; a module not yet in the installation can get another one.
+- Übertragen: a new module that does not answer is skipped, the others go on; the result shows a step-by-step protocol to download.
 
 ### Fixed
-- License page: the wait message no longer says the table is being built; it is ready ahead.
-- Smart Configurator for Windows: the license page lists its own software only and opens at once.
+- Handbook: the product sheets open in the browser instead of showing a server error.
+- Module verwalten: a module that did not answer at start-up is no longer removed from the router at the next Übernehmen.
+- Module verwalten: Übernehmen keeps the group of every module it does not move.
+- Module anlegen refuses a serial number or address already in use.
+- Übertragen: swapped addresses go over a free one, so no module is pushed to address 0; after an abort it goes back.
+- Übertragen takes the channel pair a module answers on and checks serial number and type at each address it set.
+- Übertragen shows its result and protocol after an unexpected error too.
+- Übertragen: settings and automations planned for a new module now go into the module; afterwards every module gets what differs from the configuration.
+- Automations of a new module are no longer sent before it has its address.
+- After an address change, settings and switching commands reach the module at its new address; they went to the old one until the next restart.
+- Settings, automations and group saved while an address change waits for Übertragen go to the module's present address, with rules that work now.
+- Module verwalten: two addresses can be swapped by typing them in; an address used twice is marked and refused.
+- Module verwalten names the automations that refer to a removed module.
+- A changed channel pair stays open until the module is rewired; Übertragen then registers it there with the router.
+- Saving router settings keeps groups and channel pairs of modules not transferred yet.
+- Loading a system file into an installation is refused if modules are missing there; it no longer replaces the router's module table and names modules left out.
+
+## [4.0.5] — 2026-12-16
+
+### Changed
+- Smart Configurator for Windows: works with the router on a USB serial adapter, with diagnosis, module test and updates; without a router it stays a planning tool.
+- Smart Configurator for Windows: when planning without a router, the router settings keep areas, groups, flags and collective commands.
+- Smart Configurator for Windows: own handbook for planning and commissioning, with Habitron's product sheets.
+- Modules carry their product names everywhere (e.g. Smart Controller Compact, Smart Dim, Smart Com E).
+- License page: each list names where its source code is; source code on request.
+- License page: new card for Home Assistant OS (Raspberry Pi 5); clearer card names.
+
+### Fixed
 - Firmware update: the module tile shows "Flashen" with its percent.
-- Firmware update: the bar below the tiles shows the progress of all chosen modules together.
+- Firmware update: the bar shows the progress of all chosen modules together.
 - Firmware update: only the module being flashed has the red frame.
-- Modules carry their product names everywhere (e.g. Smart Controller Compact, Smart Out R, Smart In 24, Smart Dim, Smart IO Mini, Smart Com E, Smart Com G).
-- System settings: learning or creating a module address skips addresses already taken again.
-- Errors while saving settings or automations are reported in German.
-- Module settings: the last free entry of a list (e.g. the 10th counter or logic unit) can be added again.
-- Router file dialog: no "Nur Änderungen" box, which had no effect there.
+- System settings: new module addresses skip addresses already taken.
+- Module settings: the last free entry of a list can be added.
+- Module settings: a full list locks "anlegen", not "entfernen".
+- Errors while saving are reported in German.
+- Router file dialog without the "Nur Änderungen" box.
+- Smart Configurator for Windows: the license page lists its own software only and opens at once.
+- License page: correct wait message.
 
 ## [4.0.4] — 2026-12-15
 
