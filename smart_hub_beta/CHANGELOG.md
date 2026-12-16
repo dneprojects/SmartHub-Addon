@@ -24,8 +24,8 @@
 - A changed channel pair stays open until the module is rewired; Übertragen then registers it there with the router.
 - Saving router settings keeps groups and channel pairs of modules not transferred yet.
 - Loading a system file into an installation is refused if modules are missing there; it no longer replaces the router's module table and names modules left out.
-- Saving settings or automations waits until the module is in config mode; it could be refused ("nimmt die Verknüpfungsliste nicht an").
-- Heating/cooling switched from Home Assistant waits the same way; the module could ignore it.
+- Switching the router to server mode waits a second again, so the modules are ready too: address changes, settings, automations and heating/cooling from Home Assistant could be refused.
+- Module verwalten: between Übernehmen and Übertragen a moved module no longer takes over the live data of the one still on its new address.
 - Automations the module refused are no longer shown as if they were in the module.
 
 ## [4.0.5] — 2026-12-16
