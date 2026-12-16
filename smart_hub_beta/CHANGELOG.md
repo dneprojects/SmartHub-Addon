@@ -4,14 +4,15 @@
 
 ### Added
 - Smart Configurator for Windows: Module verwalten shows the serial numbers; a module not yet in the installation can get another one.
-- Übertragen: a new module that does not answer is skipped, the others go on; the result shows a step-by-step protocol to download.
+- Übertragen: a new module that does not answer is skipped, the others go on.
+- Übertragen says first whether everything is in order or what went wrong; the steps fold out below, and the protocol can be downloaded.
 
 ### Fixed
 - Handbook: the product sheets open in the browser instead of showing a server error.
 - Module verwalten: a module that did not answer at start-up is no longer removed from the router at the next Übernehmen.
 - Module verwalten: Übernehmen keeps the group of every module it does not move.
 - Module anlegen refuses a serial number or address already in use.
-- Übertragen: swapped addresses go over a free one, so no module is pushed to address 0; after an abort it goes back.
+- Übertragen: each new address is confirmed by the module itself, and a swap starts only if both modules answer; after an abort a module without address goes back.
 - Übertragen takes the channel pair a module answers on and checks serial number and type at each address it set.
 - Übertragen shows its result and protocol after an unexpected error too.
 - Übertragen: settings and automations planned for a new module now go into the module; afterwards every module gets what differs from the configuration.
@@ -24,6 +25,7 @@
 - Saving router settings keeps groups and channel pairs of modules not transferred yet.
 - Loading a system file into an installation is refused if modules are missing there; it no longer replaces the router's module table and names modules left out.
 - Saving settings or automations waits until the module is in config mode; it could be refused ("nimmt die Verknüpfungsliste nicht an").
+- Heating/cooling switched from Home Assistant waits the same way; the module could ignore it.
 - Automations the module refused are no longer shown as if they were in the module.
 
 ## [4.0.5] — 2026-12-16
