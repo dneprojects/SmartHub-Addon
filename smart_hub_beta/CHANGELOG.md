@@ -8,6 +8,7 @@
 - License page: the integration card is called "Habitron Integration für Home Assistant".
 - License page: Home Assistant OS lists its packages, for the Raspberry Pi 5.
 - Smart Configurator for Windows: finds the router on a USB serial adapter and then works like the app, with diagnosis, module test and updates; without a router it stays a planning tool.
+- Smart Configurator for Windows: when planning without a router, areas, groups, flags and collective commands can be set in the router settings and are kept, also before the first module.
 - Smart Configurator for Windows: own handbook under Dokumentation, for planning a system and commissioning it on the PC, with Habitron's product sheets and wiring forms.
 
 ### Fixed
@@ -16,6 +17,11 @@
 - Firmware update: the module tile shows "Flashen" with its percent.
 - Firmware update: the bar below the tiles shows the progress of all chosen modules together.
 - Firmware update: only the module being flashed has the red frame.
+- Modules carry their product names everywhere (e.g. Smart Controller Compact, Smart Out R, Smart In 24, Smart Dim, Smart IO Mini, Smart Com E, Smart Com G).
+- System settings: learning or creating a module address skips addresses already taken again.
+- Errors while saving settings or automations are reported in German.
+- Module settings: the last free entry of a list (e.g. the 10th counter or logic unit) can be added again.
+- Router file dialog: no "Nur Änderungen" box, which had no effect there.
 
 ## [4.0.4] — 2026-12-15
 
