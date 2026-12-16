@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Added
+- Installer: a system file whose modules sit elsewhere or are missing, an empty router included, loads as the plan; Übertragen sets the addresses by serial number, then writes the file's configuration.
 - Smart Configurator for Windows: Module verwalten shows the serial numbers; a module not yet in the installation can get another one.
 - Module verwalten on the hub: a module not yet transferred can get another serial number, for one typed wrong.
 - Übertragen: a new module that does not answer is skipped, the others go on.
@@ -12,6 +13,10 @@
 - After an address change the hub waits for the router to collect from all modules without switching it to operate mode first, which kept the router collecting a minute and filled the log with warnings.
 
 ### Fixed
+- A refused configuration file is logged with its reason, no longer as uploaded.
+- Übertragen: when another module answers into the broadcast of a new module, the next try waits until the router has asked all modules again.
+- No more "CRC mismatch" warning after a list was uploaded or the automations of a planned module were changed.
+- Switching the router out of operate mode no longer logs a router mismatch when the modules' events come before its answer.
 - Handbook: the product sheets open in the browser instead of showing a server error.
 - Module verwalten: a module that did not answer at start-up is no longer removed from the router at the next Übernehmen.
 - Module verwalten: Übernehmen keeps the group of every module it does not move.
