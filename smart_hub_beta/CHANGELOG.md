@@ -7,6 +7,7 @@
 - Übertragen: a new module that does not answer is skipped, the others go on.
 - Übertragen says first whether everything is in order or what went wrong; the steps fold out below, and the protocol can be downloaded.
 - The result of Übertragen has a button Erneut übertragen while something is open, such as a module still to be rewired.
+- After an address change the hub waits for the router to collect from all modules without switching it to operate mode first, which kept the router collecting a minute and filled the log with warnings.
 
 ### Fixed
 - Handbook: the product sheets open in the browser instead of showing a server error.
