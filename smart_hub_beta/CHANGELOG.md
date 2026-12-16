@@ -23,6 +23,8 @@
 - A changed channel pair stays open until the module is rewired; Übertragen then registers it there with the router.
 - Saving router settings keeps groups and channel pairs of modules not transferred yet.
 - Loading a system file into an installation is refused if modules are missing there; it no longer replaces the router's module table and names modules left out.
+- Saving settings or automations waits until the module is in config mode; it could be refused ("nimmt die Verknüpfungsliste nicht an").
+- Automations the module refused are no longer shown as if they were in the module.
 
 ## [4.0.5] — 2026-12-16
 
