@@ -1,5 +1,23 @@
 # Changelog
 
+## [4.0.6] — 2026-12-17
+
+### Fixed
+- Module verwalten: a module without serial number (e.g. BM180 with firmware V1.1) is no longer removed from the router at Übernehmen.
+- A silent module is not planned from a backup when its serial number now belongs to another module; Übertragen never moves a module of the installation to a new module's address.
+- Transfer: new modules keep their plan if the transfer stops; a planned module that is not connected costs one try instead of three; two modules left on one free address get one each.
+- Stored plan: one that fails to load no longer stops the hub and holds the transfer until it is loaded or dropped; each router keeps its own plan file.
+- A module planned back to its own address is no change; a module left without address is no longer reported to Home Assistant as module 0.
+- Saving only the automations keeps a module's planned settings.
+- Address tools and module re-read wait while a plan is open; the start page shows „Planung offen“.
+- Module test: no test page for planned or moved modules; a failed test page no longer leaves the router in server mode.
+- Smart Com E: the page of a planned module opens; a reader with an empty block no longer causes a server error.
+- API: ekey and IR commands find the module by its bus address.
+- Module settings: paging through the pages no longer counts as a change.
+- Log: planned modules are listed at startup; the stored plan's messages reach the log again.
+- Look: more space between address and state chip; „Ändern“ buttons as high as their fields; slimmer fields and buttons on the phone.
+- Image build about 10 minutes faster.
+
 ## [4.0.5] — 2026-12-17
 
 ### Added
