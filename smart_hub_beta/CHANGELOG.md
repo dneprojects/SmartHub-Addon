@@ -13,6 +13,7 @@
 - After an address change the hub waits for the router to collect from all modules without switching it to operate mode first, which kept the router collecting a minute and filled the log with warnings.
 - Planned modules, addresses and configuration survive a restart of the hub; a plan that no longer fits the installation can be loaded again or dropped in Module verwalten.
 - Module verwalten: a module that did not answer can be planned from the newest backup that has it; Übertragen removes it from the router, so its error goes away, and its settings and automations stay for when it is back.
+- A module's own configuration file can be loaded into a planned module while other changes wait for Übertragen; the plan keeps it.
 
 ### Fixed
 - A refused configuration file is logged with its reason, no longer as uploaded.
@@ -48,6 +49,9 @@
 - Übertragen waits until the router has read all modules again, up to 60 seconds; a single new module was reported as "Router gibt keine Auskunft".
 - Reading in modules and restarting the router wait as long as the router needs (up to 60 seconds) instead of a fixed time.
 - Übertragen: a new module that could not be checked or read in stays marked, and the next Übertragen sends its settings and automations.
+
+### Changed
+- Runs on Python 3.14: the Home Assistant app, the Windows program and the checks.
 
 ## [4.0.5] — 2026-12-16
 
