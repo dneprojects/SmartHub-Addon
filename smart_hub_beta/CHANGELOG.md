@@ -14,6 +14,7 @@
 - Planned modules, addresses and configuration survive a restart of the hub; a plan that no longer fits the installation can be loaded again or dropped in Module verwalten.
 - Module verwalten: a module that did not answer can be planned from the newest backup that has it; Übertragen removes it from the router, so its error goes away, and its settings and automations stay for when it is back.
 - A module's own configuration file can be loaded into a planned module while other changes wait for Übertragen; the plan keeps it.
+- Module tiles show the address as a chip in the photo's corner, green online, orange planned, red offline (F1); a module's page names its state beside the address.
 
 ### Fixed
 - A refused configuration file is logged with its reason, no longer as uploaded.
