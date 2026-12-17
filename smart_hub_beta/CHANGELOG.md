@@ -20,6 +20,12 @@
 - Smart Com E: card Auswertungen with the access log and the stored users (status, fingers); both tables can be exported.
 
 ### Fixed
+- While a transfer runs, the plan cannot be changed, also not from a second browser tab, and no second transfer starts.
+- A removal that fails on the way stays planned for the next transfer.
+- The daily backup waits while planned changes are not transferred, so it holds the installation, not the plan.
+- Loading a router part that fails says so instead of „geladen“.
+- A module the router still marks with F1 counts as online again once it answers.
+- Image build: the Home Assistant OS licence list is refreshed again.
 - Firmware updates of router and modules wait until planned changes are transferred; a module with a planned address was flashed on the wrong one.
 - A whole system file is not loaded by address while a plan is open; a part loaded into a planned module keeps its serial number.
 - The stored plan belongs to its router, and only a backup of the same installation names or plans a silent module.
