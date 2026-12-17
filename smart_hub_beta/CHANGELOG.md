@@ -3,6 +3,17 @@
 ## [Unreleased]
 
 ### Fixed
+- Module test: planned or moved modules have no test page; a failed test page no longer leaves the router in server mode.
+- A stored plan that fails to load no longer stops the hub from starting; the installation stays as read in.
+- Transfer: new modules keep their plan if the transfer stops during the configuration step.
+- A stored plan that was not loaded blocks the transfer until it is loaded or dropped; each router keeps its own plan file.
+- Saving only the automations keeps a module's planned settings; the module shows „Konfiguration wartet“.
+- Address tools (System settings, API) are refused while a plan is open.
+- A module planned back to its own address no longer counts as a change.
+- A module left without address by a transfer is no longer reported to Home Assistant as module 0.
+- API: ekey and IR commands find the module by its bus address; module re-read waits for an open plan.
+- Transfer: two modules left on a free address get one each.
+- Start page: card „Planung offen“ while a plan holds up the daily backup and updates.
 - Image build about 8 minutes faster: license texts not found online are not asked for again.
 - Log: a planned module is listed at startup („planning mode“); the stored plan's messages reach the log again.
 - Smart Com E: asking a reader whose block is empty no longer fails (server error on the module page).
