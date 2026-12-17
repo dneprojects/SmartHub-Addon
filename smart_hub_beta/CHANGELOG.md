@@ -3,6 +3,8 @@
 ## [Unreleased]
 
 ### Fixed
+- Image build about 8 minutes faster: license texts not found online are not asked for again.
+- Log: a planned module is listed at startup („planning mode“); the stored plan's messages reach the log again.
 - Smart Com E: asking a reader whose block is empty no longer fails (server error on the module page).
 - Transfer: a planned module that is not connected costs one try instead of three, each with a 30 s wait.
 - The page of a planned Smart Com E opens; it no longer asks the absent ekey reader (was a server error).
