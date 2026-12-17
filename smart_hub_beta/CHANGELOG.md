@@ -3,6 +3,8 @@
 ## [Unreleased]
 
 ### Fixed
+- Image build about 2 minutes faster: the license lists of Home Assistant are reused while its stable release is unchanged.
+- Module verwalten: the „Ändern“ buttons are as high as the fields of their row; on the phone fields and buttons are slimmer, 30 px (Habitron UI 0.58.1).
 - Module test: planned or moved modules have no test page; a failed test page no longer leaves the router in server mode.
 - A stored plan that fails to load no longer stops the hub from starting; the installation stays as read in.
 - Transfer: new modules keep their plan if the transfer stops during the configuration step.
