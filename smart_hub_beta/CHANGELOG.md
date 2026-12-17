@@ -1,98 +1,36 @@
 # Changelog
 
-## [Unreleased]
+## [4.0.5] — 2026-12-17
 
 ### Added
-- Installer: a system file whose modules sit elsewhere or are missing, an empty router included, loads as the plan; Übertragen sets the addresses by serial number, then writes the file's automations; the settings go at once.
-- Smart Configurator for Windows: Module verwalten shows the serial numbers; a module not yet in the installation can get another one.
-- Module verwalten on the hub: a module not yet transferred can get another serial number, for one typed wrong.
-- Übertragen: a new module that does not answer is skipped, the others go on.
-- Übertragen says first whether everything is in order or what went wrong; the steps fold out below, and the protocol can be downloaded.
-- The result of Übertragen has a button Erneut übertragen while something is open, such as a module still to be rewired.
-- A serial number pasted with a space, as printed on the module, is taken without it; the hub refuses a number with other characters than letters and digits.
-- After an address change the hub waits for the router to collect from all modules without switching it to operate mode first, which kept the router collecting a minute and filled the log with warnings.
-- Planned modules, addresses and configuration survive a restart of the hub; a plan that no longer fits the installation can be loaded again or dropped in Module verwalten.
-- Module verwalten: a module that did not answer can be planned from the newest backup that has it; Übertragen removes it from the router, so its error goes away, and its settings and automations stay for when it is back.
-- A module's own configuration file can be loaded into a planned module while other changes wait for Übertragen; the plan keeps it.
-- Module tiles show the address as a chip in the photo's corner, green online, orange planned, red offline (F1); a module's page names its state beside the address.
-- A module that did not answer at the read-in still shows among the modules, marked offline, with name and type from its newest backup; as installer its tile leads to Module verwalten.
-- Firmware update: tiles carry the address chip; planned and offline modules are not offered.
-- Smart Com E: card Auswertungen with the access log and the stored users (status, fingers); both tables can be exported.
-
-### Fixed
-- While a transfer runs, the plan cannot be changed, also not from a second browser tab, and no second transfer starts.
-- A removal that fails on the way stays planned for the next transfer.
-- The daily backup waits while planned changes are not transferred, so it holds the installation, not the plan.
-- Loading a router part that fails says so instead of „geladen“.
-- A module the router still marks with F1 counts as online again once it answers.
-- Image build: the Home Assistant OS licence list is refreshed again.
-- Firmware updates of router and modules wait until planned changes are transferred; a module with a planned address was flashed on the wrong one.
-- A whole system file is not loaded by address while a plan is open; a part loaded into a planned module keeps its serial number.
-- The stored plan belongs to its router, and only a backup of the same installation names or plans a silent module.
-- A module that never answers no longer holds up the start for a minute per wait; the wait ends once the modules without mirror stay the same for 15 s.
-- Home Assistant gets the addresses the modules answer on, not planned ones, and no planned new modules.
-- A system file loaded as plan sends the settings to the modules there at once; only addresses, new modules and automations wait for Übertragen, so a module's status can no longer undo a planned setting.
-- What a module did not take at Übertragen, and the plan of a module silent at a restart, stay for the next Übertragen; Neustart drops the stored plan.
-- Automations: a rule whose trigger, condition or action has no named element in the module (e.g. a switch without name) can be changed and taken over; it gave a server error.
-- A refused configuration file is logged with its reason, no longer as uploaded.
-- Übertragen names a module that refused its configuration instead of counting it sent.
-- Übertragen waits for the router before every address change, not only after another module's answer.
-- The message after loading a router configuration file is German.
-- Übertragen: when another module answers into the broadcast of a new module, the next try waits until the router has asked all modules again.
-- No more "CRC mismatch" warning after a list was uploaded or the automations of a planned module were changed.
-- Switching the router out of operate mode no longer logs a router mismatch when the modules' events come before its answer.
-- Handbook: the product sheets open in the browser instead of showing a server error.
-- Module verwalten: a module that did not answer at start-up is no longer removed from the router at the next Übernehmen.
-- Module verwalten: Übernehmen keeps the group of every module it does not move.
-- Module anlegen refuses a serial number or address already in use.
-- Übertragen: each new address is confirmed by the module itself, and a swap starts only if both modules answer; after an abort a module without address goes back.
-- Übertragen takes the channel pair a module answers on and checks serial number and type at each address it set.
-- Übertragen shows its result and protocol after an unexpected error too.
-- Übertragen: settings and automations planned for a new module now go into the module; afterwards every module gets what differs from the configuration.
-- Automations of a new module are no longer sent before it has its address.
-- After an address change, settings and switching commands reach the module at its new address; they went to the old one until the next restart.
-- Settings, automations and group saved while an address change waits for Übertragen go to the module's present address, with rules that work now.
-- Module verwalten: two addresses can be swapped by typing them in; an address used twice is marked and refused.
-- Module verwalten names the automations that refer to a removed module.
-- A changed channel pair stays open until the module is rewired; Übertragen then registers it there with the router.
-- Saving router settings keeps groups and channel pairs of modules not transferred yet.
-- Loading a system file into an installation is refused if modules are missing there; it no longer replaces the router's module table and names modules left out.
-- Switching the router to server mode waits a second again, so the modules are ready too: address changes, settings, automations and heating/cooling from Home Assistant could be refused.
-- Module verwalten: between Übernehmen and Übertragen a moved module no longer takes over the live data of the one still on its new address.
-- Automations the module refused are no longer shown as if they were in the module.
-- Changing an address by serial number also reaches a module the router no longer lists, and no longer takes another module off that list.
-- Adresse anlegen waits until the router has reached the module; reading it in at once failed, with an English error text.
-- Bundled firmware updated: SC Touch RMT v6.0 rev 0d, RC Compact RMK v4.6 rev 0a; both always react to an address change by serial number, the SC Touch reads its new temperature and humidity sensor.
-- Firmware update: the button that starts it is called Flashen instead of Übertragen.
-- Übertragen waits until the router has read all modules again, up to 60 seconds; a single new module was reported as "Router gibt keine Auskunft".
-- Reading in modules and restarting the router wait as long as the router needs (up to 60 seconds) instead of a fixed time.
-- Übertragen: a new module that could not be checked or read in stays marked, and the next Übertragen sends its settings and automations.
-
-### Changed
-- Smart Com E: the access log is exported as a spreadsheet file.
-- Runs on Python 3.14: the Home Assistant app, the Windows program and the checks.
-
-## [4.0.5] — 2026-12-16
-
-### Changed
-- Smart Configurator for Windows: works with the router on a USB serial adapter, with diagnosis, module test and updates; without a router it stays a planning tool.
-- Smart Configurator for Windows: when planning without a router, the router settings keep areas, groups, flags and collective commands.
+- Installer: a system file whose modules sit elsewhere or are missing loads as a plan; Übertragen sets the addresses by serial number and writes the configuration.
+- Module verwalten: serial numbers are shown and can be corrected until a module is transferred; addresses can be swapped by typing them in.
+- Module verwalten: a silent module can be planned from its newest backup and keeps its configuration for when it is back.
+- Planned modules, addresses and configuration survive a restart of the hub.
+- Übertragen: the result comes first, the steps and the protocol below, with download and Erneut übertragen.
+- Module tiles show the address as a coloured chip: online, planned, offline.
+- Smart Com E: card Auswertungen with access log and stored users, both exportable.
+- Smart Configurator for Windows: works with the router on a USB serial adapter, with diagnosis, module test and updates; without a router it is a planning tool.
 - Smart Configurator for Windows: own handbook for planning and commissioning, with Habitron's product sheets.
+
+### Changed
+- Runs on Python 3.14.
 - Modules carry their product names everywhere (e.g. Smart Controller Compact, Smart Dim, Smart Com E).
-- License page: each list names where its source code is; source code on request.
-- License page: new card for Home Assistant OS (Raspberry Pi 5); clearer card names.
+- License page: each list names where its source code is; new card for Home Assistant OS.
+- Bundled firmware: SC Touch RMT v6.0 rev 0d, RC Compact RMK v4.6 rev 0a.
+- Firmware update: the tile shows "Flashen" with its percent, a bar the progress of all modules, a red frame the module being flashed.
 
 ### Fixed
-- Firmware update: the module tile shows "Flashen" with its percent.
-- Firmware update: the bar shows the progress of all chosen modules together.
-- Firmware update: only the module being flashed has the red frame.
+- Übertragen: address changes, swaps and new modules work reliably; settings and automations reach every module at its address.
+- Modules take settings and automations reliably; a refused list keeps the module's automations.
+- Reading in modules and restarting the router wait as long as the router needs.
+- Firmware updates and the daily backup wait while planned changes are open.
+- Module settings: the last free list entry can be added; a full list locks "anlegen", not "entfernen".
 - System settings: new module addresses skip addresses already taken.
-- Module settings: the last free entry of a list can be added.
-- Module settings: a full list locks "anlegen", not "entfernen".
-- Errors while saving are reported in German.
-- Router file dialog without the "Nur Änderungen" box.
-- Smart Configurator for Windows: the license page lists its own software only and opens at once.
-- License page: correct wait message.
+- Automations: rules with an unnamed element can be changed.
+- Handbook: product sheets open.
+- Error messages in German.
+- Smart Configurator for Windows: planning without a router keeps areas, groups, flags and collective commands; the license page opens at once.
 
 ## [4.0.4] — 2026-12-15
 
