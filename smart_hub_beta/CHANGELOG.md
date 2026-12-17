@@ -3,7 +3,7 @@
 ## [Unreleased]
 
 ### Added
-- Installer: a system file whose modules sit elsewhere or are missing, an empty router included, loads as the plan; Übertragen sets the addresses by serial number, then writes the file's configuration.
+- Installer: a system file whose modules sit elsewhere or are missing, an empty router included, loads as the plan; Übertragen sets the addresses by serial number, then writes the file's automations; the settings go at once.
 - Smart Configurator for Windows: Module verwalten shows the serial numbers; a module not yet in the installation can get another one.
 - Module verwalten on the hub: a module not yet transferred can get another serial number, for one typed wrong.
 - Übertragen: a new module that does not answer is skipped, the others go on.
@@ -17,8 +17,17 @@
 - Module tiles show the address as a chip in the photo's corner, green online, orange planned, red offline (F1); a module's page names its state beside the address.
 - A module that did not answer at the read-in still shows among the modules, marked offline, with name and type from its newest backup; as installer its tile leads to Module verwalten.
 - Firmware update: tiles carry the address chip; planned and offline modules are not offered.
+- Smart Com E: card Auswertungen with the access log and the stored users (status, fingers); both tables can be exported.
 
 ### Fixed
+- Firmware updates of router and modules wait until planned changes are transferred; a module with a planned address was flashed on the wrong one.
+- A whole system file is not loaded by address while a plan is open; a part loaded into a planned module keeps its serial number.
+- The stored plan belongs to its router, and only a backup of the same installation names or plans a silent module.
+- A module that never answers no longer holds up the start for a minute per wait; the wait ends once the modules without mirror stay the same for 15 s.
+- Home Assistant gets the addresses the modules answer on, not planned ones, and no planned new modules.
+- A system file loaded as plan sends the settings to the modules there at once; only addresses, new modules and automations wait for Übertragen, so a module's status can no longer undo a planned setting.
+- What a module did not take at Übertragen, and the plan of a module silent at a restart, stay for the next Übertragen; Neustart drops the stored plan.
+- Automations: a rule whose trigger, condition or action has no named element in the module (e.g. a switch without name) can be changed and taken over; it gave a server error.
 - A refused configuration file is logged with its reason, no longer as uploaded.
 - Übertragen names a module that refused its configuration instead of counting it sent.
 - Übertragen waits for the router before every address change, not only after another module's answer.
@@ -54,6 +63,7 @@
 - Übertragen: a new module that could not be checked or read in stays marked, and the next Übertragen sends its settings and automations.
 
 ### Changed
+- Smart Com E: the access log is exported as a spreadsheet file.
 - Runs on Python 3.14: the Home Assistant app, the Windows program and the checks.
 
 ## [4.0.5] — 2026-12-16
