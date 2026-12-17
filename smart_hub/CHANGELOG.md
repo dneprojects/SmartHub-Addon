@@ -1,5 +1,37 @@
 # Changelog
 
+## [4.0.5] — 2026-12-17
+
+### Added
+- Installer: a system file whose modules sit elsewhere or are missing loads as a plan; Übertragen sets the addresses by serial number and writes the configuration.
+- Module verwalten: serial numbers are shown and can be corrected until a module is transferred; addresses can be swapped by typing them in.
+- Module verwalten: a silent module can be planned from its newest backup and keeps its configuration for when it is back.
+- Planned modules, addresses and configuration survive a restart of the hub.
+- Übertragen: the result comes first, the steps and the protocol below, with download and Erneut übertragen.
+- Module tiles show the address as a coloured chip: online, planned, offline.
+- Smart Com E: card Auswertungen with access log and stored users, both exportable.
+- Smart Configurator for Windows: works with the router on a USB serial adapter, with diagnosis, module test and updates; without a router it is a planning tool.
+- Smart Configurator for Windows: own handbook for planning and commissioning, with Habitron's product sheets.
+
+### Changed
+- Runs on Python 3.14.
+- Modules carry their product names everywhere (e.g. Smart Controller Compact, Smart Dim, Smart Com E).
+- License page: each list names where its source code is; new card for Home Assistant OS.
+- Bundled firmware: SC Touch RMT v6.0 rev 0d, RC Compact RMK v4.6 rev 0a.
+- Firmware update: the tile shows "Flashen" with its percent, a bar the progress of all modules, a red frame the module being flashed.
+
+### Fixed
+- Übertragen: address changes, swaps and new modules work reliably; settings and automations reach every module at its address.
+- Modules take settings and automations reliably; a refused list keeps the module's automations.
+- Reading in modules and restarting the router wait as long as the router needs.
+- Firmware updates and the daily backup wait while planned changes are open.
+- Module settings: the last free list entry can be added; a full list locks "anlegen", not "entfernen".
+- System settings: new module addresses skip addresses already taken.
+- Automations: rules with an unnamed element can be changed.
+- Handbook: product sheets open.
+- Error messages in German.
+- Smart Configurator for Windows: planning without a router keeps areas, groups, flags and collective commands; the license page opens at once.
+
 ## [4.0.4] — 2026-12-15
 
 ### Changed
