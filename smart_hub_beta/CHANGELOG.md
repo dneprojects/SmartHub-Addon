@@ -1,5 +1,10 @@
 # Changelog
 
+## [Unreleased]
+
+### Fixed
+- A silent module is not planned from a backup when its serial number now belongs to another module, and Übertragen never moves a module of the installation to a new module's address.
+
 ## [4.0.5] — 2026-12-17
 
 ### Added
