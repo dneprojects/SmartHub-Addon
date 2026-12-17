@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Fixed
+- Module verwalten: a module without serial number (e.g. BM180 with firmware V1.1) is no longer removed from the router at Übernehmen.
 - A silent module is not planned from a backup when its serial number now belongs to another module, and Übertragen never moves a module of the installation to a new module's address.
 
 ## [4.0.5] — 2026-12-17
