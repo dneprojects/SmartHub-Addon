@@ -3,6 +3,7 @@
 ## [Unreleased]
 
 ### Fixed
+- Smart Com E: asking a reader whose block is empty no longer fails (server error on the module page).
 - Transfer: a planned module that is not connected costs one try instead of three, each with a 30 s wait.
 - The page of a planned Smart Com E opens; it no longer asks the absent ekey reader (was a server error).
 - Module settings: paging through the pages no longer counts as a change; an unknown area stays selectable as „unbekannt“.
