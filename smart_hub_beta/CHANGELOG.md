@@ -3,6 +3,10 @@
 ## [Unreleased]
 
 ### Fixed
+- Transfer: a planned module that is not connected costs one try instead of three, each with a 30 s wait.
+- The page of a planned Smart Com E opens; it no longer asks the absent ekey reader (was a server error).
+- Module settings: paging through the pages no longer counts as a change; an unknown area stays selectable as „unbekannt“.
+- Module page: more space between address and state chip.
 - Module verwalten: a module without serial number (e.g. BM180 with firmware V1.1) is no longer removed from the router at Übernehmen.
 - A silent module is not planned from a backup when its serial number now belongs to another module, and Übertragen never moves a module of the installation to a new module's address.
 
