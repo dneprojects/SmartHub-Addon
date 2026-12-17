@@ -15,6 +15,8 @@
 - Module verwalten: a module that did not answer can be planned from the newest backup that has it; Übertragen removes it from the router, so its error goes away, and its settings and automations stay for when it is back.
 - A module's own configuration file can be loaded into a planned module while other changes wait for Übertragen; the plan keeps it.
 - Module tiles show the address as a chip in the photo's corner, green online, orange planned, red offline (F1); a module's page names its state beside the address.
+- A module that did not answer at the read-in still shows among the modules, marked offline, with name and type from its newest backup; as installer its tile leads to Module verwalten.
+- Firmware update: tiles carry the address chip; planned and offline modules are not offered.
 
 ### Fixed
 - A refused configuration file is logged with its reason, no longer as uploaded.
