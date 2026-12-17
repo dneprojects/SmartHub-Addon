@@ -11,9 +11,14 @@
 - The result of Übertragen has a button Erneut übertragen while something is open, such as a module still to be rewired.
 - A serial number pasted with a space, as printed on the module, is taken without it; the hub refuses a number with other characters than letters and digits.
 - After an address change the hub waits for the router to collect from all modules without switching it to operate mode first, which kept the router collecting a minute and filled the log with warnings.
+- Planned modules, addresses and configuration survive a restart of the hub; a plan that no longer fits the installation can be loaded again or dropped in Module verwalten.
+- Module verwalten: a module that did not answer can be planned from the newest backup that has it; Übertragen removes it from the router, so its error goes away, and its settings and automations stay for when it is back.
 
 ### Fixed
 - A refused configuration file is logged with its reason, no longer as uploaded.
+- Übertragen names a module that refused its configuration instead of counting it sent.
+- Übertragen waits for the router before every address change, not only after another module's answer.
+- The message after loading a router configuration file is German.
 - Übertragen: when another module answers into the broadcast of a new module, the next try waits until the router has asked all modules again.
 - No more "CRC mismatch" warning after a list was uploaded or the automations of a planned module were changed.
 - Switching the router out of operate mode no longer logs a router mismatch when the modules' events come before its answer.
