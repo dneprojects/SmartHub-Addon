@@ -1,5 +1,20 @@
 # Changelog
 
+## [4.0.7] — 2026-12-18
+
+### Changed
+- Module tiles show planned changes as a chip (Neu, Adr. 15, Kanal 5+6, Automationen, Einstellungen) or their number; the module page lists them all.
+- A module's address shows where it answers until the transfer.
+- Start page: Einrichten comes first while changes are not transferred; the card „Planung offen“ is gone.
+- Einrichten: new tile „Übertragen“ with the changes per module; „Übertragen“ in the bar is inactive with nothing to transfer.
+- The tile to go on with has the focus: Enter opens it. Tiles show focus by a short red bar.
+- Module verwalten: „Neustart“ is now „Verwerfen“.
+
+### Fixed
+- Swapping modules on different channel pairs no longer drops one from the router's channel table.
+- Loading files and firmware updates are refused during a transfer instead of running after it.
+- A refused firmware update shows its reason as a message.
+
 ## [4.0.6] — 2026-12-17
 
 ### Fixed
