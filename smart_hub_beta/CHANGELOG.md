@@ -1,14 +1,16 @@
 # Changelog
 
-## [Unreleased]
+## [4.0.8] — 2026-12-18
 
 ### Added
 - Home Assistant reloads the Habitron integration after a transfer, saved settings or a restore (integration 3.5.2 or later).
 
 ### Changed
-- Module settings and automations are refused during a transfer and keep the form, instead of running after it.
+- Module settings and automations are refused during a transfer and keep the form.
 - Einrichten: „Verwerfen“ asks first while changes would be lost and names them.
-- A second browser tab's wait popup shows that another operation runs, not that one's progress.
+
+### Fixed
+- A second browser tab's wait popup no longer shows another tab's progress.
 
 ## [4.0.7] — 2026-12-18
 
