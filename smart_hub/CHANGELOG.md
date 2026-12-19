@@ -1,5 +1,12 @@
 # Changelog
 
+## [4.0.9] — 2026-12-19
+
+### Fixed
+- Start page: a link from Home Assistant to a module page opens it once; the start page no longer jumps back to it.
+- App: Home Assistant is reloaded again after the app was updated or restarted.
+- Log: a module the router never heard from is listed as not responding instead of a setup error with its empty type.
+
 ## [4.0.8] — 2026-12-18
 
 ### Added
