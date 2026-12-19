@@ -1,13 +1,12 @@
 # Changelog
 
-## [Unreleased]
-
-### Fixed
-- Loading a module file into an SC Touch: the panel app gets the new module name together with the automations.
-
 ## [4.0.9] — 2026-12-19
 
+### Changed
+- Bundled SC Touch firmware RMT v6.0 rev 0e and app 1.5.11: a renamed module reaches its panel at once; room climate from a Shelly BLU H&T.
+
 ### Fixed
+- Loading a module file into an SC Touch: the panel app gets the new module name.
 - Start page: a link from Home Assistant to a module page opens it once; the start page no longer jumps back to it.
 - App: Home Assistant is reloaded again after the app was updated or restarted.
 - Log: a module the router never heard from is listed as not responding instead of a setup error with its empty type.
