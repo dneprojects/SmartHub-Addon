@@ -3,7 +3,8 @@
 ## [4.0.9] — 2026-12-19
 
 ### Changed
-- Bundled SC Touch firmware RMT v6.0 rev 0e and app 1.5.11: a renamed module reaches its panel at once; room climate from a Shelly BLU H&T.
+- Bundled SC Touch firmware RMT v6.0 rev 0e and app 1.5.12: a renamed module reaches its panel at once; room climate from a Shelly BLU H&T.
+- SC Touch app: the USB communication line on the start page is hidden by default; it can be switched on under System information, Communication.
 
 ### Fixed
 - Loading a module file into an SC Touch: the panel app gets the new module name.
