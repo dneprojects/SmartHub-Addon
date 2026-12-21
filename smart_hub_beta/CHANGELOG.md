@@ -3,11 +3,12 @@
 ## [4.0.9] — 2026-12-19
 
 ### Changed
-- Bundled SC Touch firmware RMT v6.0 rev 0e and app 1.5.15: a renamed module reaches its panel at once; room climate from a Shelly BLU H&T.
+- Bundled SC Touch firmware RMT v6.0 rev 0e and app 1.5.16: a renamed module reaches its panel at once; room climate from a Shelly BLU H&T.
 - SC Touch app: the USB communication line on the start page is hidden by default; it can be switched on under System information, Communication.
 - SC Touch app: new display setting dims the ambient light to half brightness when the display dims (off by default).
 - SC Touch app: button to request the module's init by hand (System information, Communication).
 - SC Touch camera: picture format selectable (4:3 landscape, 1:1, 3:4 portrait), always the full sensor width.
+- SC Touch camera: preview still with the cropped area dimmed; crop at the top only as an option; sensor size shown.
 - SC Touch firmware: motion detector less sensitive.
 
 ### Fixed
