@@ -1,5 +1,15 @@
 # Changelog
 
+## [4.0.10] — 2026-12-21
+
+### Changed
+- Bundled SC Touch app 1.5.19 (firmware stays RMT v6.0 rev 0e).
+- SC Touch camera: the picture section can be moved in the preview; resolution selectable (normal/high).
+- SC Touch: a short press of the middle button closes the settings and the side menu.
+
+### Fixed
+- SC Touch camera: the preview in the settings appears without a running stream.
+
 ## [4.0.9] — 2026-12-19
 
 ### Changed
