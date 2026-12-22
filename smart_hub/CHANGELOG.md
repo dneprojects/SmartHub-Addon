@@ -3,11 +3,12 @@
 ## [4.0.10] — 2026-12-21
 
 ### Changed
-- Bundled SC Touch app 1.5.21 (firmware stays RMT v6.0 rev 0e).
+- Bundled SC Touch app 1.5.22 (firmware stays RMT v6.0 rev 0e).
 - SC Touch camera: the picture section can be moved in the preview; resolution selectable (normal/high) where the camera offers a higher 4:3 one.
 - SC Touch: a short press of the middle button closes the settings and the side menu.
 - SC Touch: the dimmed display wakes from motion value 10 (was 5).
 - SC Touch: the app restarts by itself after a system update ended it; to be allowed once per device (Settings, Display).
+- SC Touch: wake words retrained, far fewer false triggers.
 
 ### Fixed
 - SC Touch camera: the preview in the settings appears without a running stream.
