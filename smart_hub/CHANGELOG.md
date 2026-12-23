@@ -3,7 +3,7 @@
 ## [4.0.10] — 2026-12-21
 
 ### Changed
-- Bundled SC Touch app 1.5.22 and firmware RMT v6.0 rev 0f.
+- Bundled SC Touch app 1.5.23 and firmware RMT v6.0 rev 0f.
 - SC Touch: a direct command triggered on the display also runs the module's own rules.
 - SC Touch camera: the picture section can be moved in the preview; resolution selectable (normal/high) where the camera offers a higher 4:3 one.
 - SC Touch: a short press of the middle button closes the settings and the side menu.
@@ -12,6 +12,7 @@
 - SC Touch: wake words retrained, far fewer false triggers.
 
 ### Fixed
+- SC Touch: the link to the module comes back by itself after the USB connection dropped, e.g. while flashing.
 - SC Touch camera: the preview in the settings appears without a running stream.
 
 ## [4.0.9] — 2026-12-19
