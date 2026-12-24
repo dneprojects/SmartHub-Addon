@@ -10,6 +10,7 @@
 
 ### Fixed
 - A missing module alone no longer offers "Übertragen" nor puts Einrichten first on the start page, and no longer blocks firmware updates and backups.
+- A system file loads while a module is missing; the missing module takes the file's configuration as its plan.
 - A module marked missing by hand in the plan file is treated like one planned as missing: back, its configuration from the backup is not kept for the transfer.
 - Loading a module file or backup: a transfer that broke off is reported with its reason instead of as a wrong module type.
 
