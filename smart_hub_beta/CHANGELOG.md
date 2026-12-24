@@ -1,5 +1,16 @@
 # Changelog
 
+## [4.0.11] — 2026-12-24
+
+### Changed
+- Bundled SC Touch firmware RMT v6.0 rev 10: the LED command no longer overwrites contrast, language, set temperature and the number of direct commands.
+- Bundled SC Touch app 1.5.24: the display no longer wakes itself up right after dimming.
+- A missing module planned from its backup shows as "Fehlt" instead of "Neu"; the transfer asks it once and notes that it is still gone instead of reporting an error.
+- A missing module is looked for at every start of the hub; back, it is an ordinary module again with its own configuration.
+
+### Fixed
+- Loading a module file or backup: a transfer that broke off is reported with its reason instead of as a wrong module type.
+
 ## [4.0.10] — 2026-12-21
 
 ### Changed
