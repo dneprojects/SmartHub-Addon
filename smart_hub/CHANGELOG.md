@@ -9,6 +9,8 @@
 - A missing module is looked for at every start of the hub; back, it is an ordinary module again with its own configuration.
 
 ### Fixed
+- A missing module alone no longer offers "Übertragen" nor puts Einrichten first on the start page, and no longer blocks firmware updates and backups.
+- A module marked missing by hand in the plan file is treated like one planned as missing: back, its configuration from the backup is not kept for the transfer.
 - Loading a module file or backup: a transfer that broke off is reported with its reason instead of as a wrong module type.
 
 ## [4.0.10] — 2026-12-21
