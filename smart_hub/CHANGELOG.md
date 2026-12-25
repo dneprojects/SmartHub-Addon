@@ -4,11 +4,12 @@
 
 ### Changed
 - Bundled SC Touch firmware RMT v6.0 rev 10: the LED command no longer overwrites contrast, language, set temperature and the number of direct commands.
-- Bundled SC Touch app 1.5.24: the display no longer wakes itself up right after dimming.
+- Bundled SC Touch app 1.5.25: the display no longer wakes itself up right after dimming.
 - A missing module planned from its backup shows as "Fehlt" instead of "Neu"; the transfer asks it once and notes that it is still gone instead of reporting an error.
 - A missing module is looked for at every start of the hub; back, it is an ordinary module again with its own configuration.
 
 ### Fixed
+- SC Touch app renews its Home Assistant token before it expires: no more "Login attempt failed" notices after a longer connection break.
 - A missing module alone no longer offers "Übertragen" nor puts Einrichten first on the start page, and no longer blocks firmware updates and backups.
 - A system file loads while a module is missing; the missing module takes the file's configuration as its plan.
 - A module marked missing by hand in the plan file is treated like one planned as missing: back, its configuration from the backup is not kept for the transfer.
