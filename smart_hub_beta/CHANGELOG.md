@@ -1,5 +1,15 @@
 # Changelog
 
+## [4.0.12] — 2026-12-25
+
+### Changed
+- Bundled SC Touch firmware RMT v6.0 rev 11: the display no longer disturbs the upload of automations.
+- Bundled SC Touch app 1.5.26: Ambient Light sends far less data to the module, and none while it does not answer.
+
+### Fixed
+- Uploading automations: a package the module did not answer is sent again instead of being skipped; the upload no longer breaks off with "Antwort 250".
+- Saving module settings: a setting the module did not answer is sent again; if it still does not answer, this is reported.
+
 ## [4.0.11] — 2026-12-24
 
 ### Changed
