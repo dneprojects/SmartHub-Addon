@@ -3,12 +3,18 @@
 ## [4.0.12] — 2026-12-25
 
 ### Changed
-- Bundled SC Touch firmware RMT v6.0 rev 11: the display no longer disturbs the upload of automations.
-- Bundled SC Touch app 1.5.26: Ambient Light sends far less data to the module, and none while it does not answer.
+- Bundled SC Touch firmware RMT v6.0 rev 12 and app 1.5.27.
+- SC Touch: the display no longer disturbs the upload of automations.
+- SC Touch: Ambient Light sends far less data to the module, and none while it does not answer.
+- SC Touch: the state of Ambient Light and corner LEDs is right again after a restart of the module or the router.
+- SC Touch: a corner LED switched on without a color takes its last one.
+- SC Touch: wake words are checked a second time, fewer false triggers.
 
 ### Fixed
 - Uploading automations: a package the module did not answer is sent again instead of being skipped; the upload no longer breaks off with "Antwort 250".
 - Saving module settings: a setting the module did not answer is sent again; if it still does not answer, this is reported.
+- As Home Assistant app the hub no longer announces itself to all devices in the network: no more "API connection from … refused" warning at the start because of a TV or monitor.
+- A first failed try to hand the pairing data to Home Assistant is no longer shown in the log; it is repeated anyway.
 
 ## [4.0.11] — 2026-12-24
 
