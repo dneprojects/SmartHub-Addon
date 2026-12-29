@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.6
+
+- Zu kurze Aufnahmen zählen nicht mehr mit. Bisher konnte ein Training deshalb beginnen und mangels brauchbarer Rufe scheitern
+
 ## 0.1.5
 
 - Störgeräusche zählen beim Training dreimal so viel, damit neue Netze seltener falsch auslösen
