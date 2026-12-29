@@ -4,7 +4,7 @@ Passt die Wake-Word-Erkennung der Smart Controller Touch an die Stimmen in deine
 
 ![Supports aarch64 Architecture][aarch64-shield]
 
-**Experimentell:** Diese App ist auf dem Raspberry Pi noch nicht erprobt.
+**Experimentell:** Ein Training auf dem Raspberry Pi ist noch nicht erprobt.
 
 ## Über die App
 

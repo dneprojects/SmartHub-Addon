@@ -3,7 +3,7 @@
 Smart Training kann die Wake-Word-Erkennung deiner Raumcontroller an die Stimmen in deinem Haushalt anpassen. Du bedienst es im
 Smart Configurator des Smart Hub, nicht hier.
 
-**Experimentell:** Die App ist auf dem Raspberry Pi noch nicht erprobt.
+**Experimentell:** Ein Training auf dem Raspberry Pi ist noch nicht erprobt.
 
 ## Voraussetzungen
 
