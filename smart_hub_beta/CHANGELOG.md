@@ -6,6 +6,9 @@
 - Page "Smart Training" while the Home Assistant app of that name runs: switch, pause and start the wake word training, see its state, results and development as charts, activate or reset a net. The training pauses while the hub is busy.
 
 ### Changed
+- Bundled SC Touch app 1.5.29.
+- SC Touch: new nets for the wake words Smart Touch and OK Touch, not yet tried on a device; an own threshold for these two starts again at 0.9.
+- SC Touch: the switch for sending wake word recordings goes off once with the update, please switch it on again where wanted.
 - Firmware updates wait only while a reachable module has a new address, another channel or its removal open; missing or unreachable modules and open settings or automations no longer block them. The message names the modules.
 
 ### Fixed
