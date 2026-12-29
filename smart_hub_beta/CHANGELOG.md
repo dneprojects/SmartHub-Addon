@@ -7,7 +7,7 @@
 - Document "Smart Training" on the page "Dokumentation", while that app runs.
 
 ### Changed
-- Bundled SC Touch app 1.5.32.
+- Bundled SC Touch app 1.5.35.
 - Bundled Fanser firmware FANKEY V2.0 rev 74: after a reset the module uses the finger numbering of new ekey readers at once.
 - SC Touch: new nets for the wake words Smart Touch and OK Touch; an own threshold for these two starts again at 0.9.
 - SC Touch: the switch for sending wake word recordings goes off once with the update, please switch it on again where wanted.
@@ -15,6 +15,8 @@
 
 ### Fixed
 - SC Touch: a command spoken quietly or from a distance is no longer cut off after 3 seconds.
+- SC Touch: about 12 % of the microphone sound was lost.
+- SC Touch: the confirmation tone was missing at the first wake word after a start of the app.
 - Updating all modules at once no longer counts planned or missing modules in.
 - Firmware updates of the Fanser (Smart Com E), Smart Detect 180-2, Smart Sensor and Smart Dim-2 are offered again.
 - Firmware of the Fanser can no longer be sent by mistake to an older keypad, which reports the same type.
