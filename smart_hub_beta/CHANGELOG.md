@@ -7,12 +7,13 @@
 - Document "Smart Training" on the page "Dokumentation", while that app runs.
 
 ### Changed
-- Bundled SC Touch app 1.5.31.
+- Bundled SC Touch app 1.5.32.
 - SC Touch: new nets for the wake words Smart Touch and OK Touch; an own threshold for these two starts again at 0.9.
 - SC Touch: the switch for sending wake word recordings goes off once with the update, please switch it on again where wanted.
 - Firmware updates wait only while a reachable module has a new address, another channel or its removal open; missing or unreachable modules and open settings or automations no longer block them. The message names the modules.
 
 ### Fixed
+- SC Touch: a command spoken quietly or from a distance is no longer cut off after 3 seconds.
 - Updating all modules at once no longer counts planned or missing modules in.
 
 ## [4.0.12] — 2026-12-25
