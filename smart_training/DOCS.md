@@ -3,7 +3,7 @@
 Smart Training kann die Wake-Word-Erkennung deiner Raumcontroller an die Stimmen in deinem Haushalt anpassen. Du bedienst es im
 Smart Configurator des Smart Hub, nicht hier.
 
-**Experimentell:** Ein Training auf dem Raspberry Pi ist noch nicht erprobt.
+**Experimentell:** Auf einem Raspberry Pi liefen Trainings durch, sie dauerten etwas über eine Stunde. Ein Nutzen im Alltag ist noch nicht belegt.
 
 ## Voraussetzungen
 
@@ -15,11 +15,16 @@ Smart Configurator des Smart Hub, nicht hier.
 ## Was passiert
 
 1. Die Raumcontroller speichern kurze Aufnahmen rund um das Wake Word.
-   Auch ein knapp verpasster Ruf zählt, wenn du ihn gleich danach mit Erfolg wiederholst.
-2. Sind genug neue Rufe da, beginnt höchstens einmal pro Woche ein Training. Bei Last, Hitze oder Sprachbefehlen pausiert es.
-3. Ein neues Netz wird nur übernommen, wenn es alle neuen Rufe erkennt, die das heutige Netz auch erkennt, und sonst nichts verloren geht.
-   Ist schon ein angepasstes Netz aktiv, muss das neue auch alle Rufe erkennen, die dieses erkennt.
-4. Es läuft zuerst nur mit, ohne zu entscheiden. Als bereit gilt es frühestens nach 7 Tagen und 100 Stunden je Gerät. Automatisch aktiviert wird es in dieser Version nicht.
+   Auch ein knapp nicht erkannter Aufruf zählt, wenn du ihn gleich danach mit Erfolg wiederholst.
+2. Sind genug neue Aufrufe da, beginnt höchstens einmal pro Woche ein Training. Bei Last, Hitze oder Sprachbefehlen pausiert es.
+3. Ein neues Netz wird nur übernommen, wenn es alle neuen Aufrufe erkennt, die das heutige Netz auch erkennt, und sonst nichts verloren geht.
+   Ist schon ein angepasstes Netz aktiv, muss das neue auch alle Aufrufe erkennen, die dieses erkennt.
+4. Es läuft zuerst nur mit, ohne zu entscheiden. Als bereit gilt es frühestens nach 7 Tagen und 100 Stunden je Gerät, und nur, wenn es dabei auf jedem Gerät
+   - keinen Aufruf verloren hat, den das entscheidende Netz erkannt hat,
+   - mindestens einen Aufruf zusätzlich erkannt hätte und
+   - nicht öfter falsch ausgelöst hätte.
+
+   Automatisch aktiviert wird es in dieser Version nicht.
 
 ## Starten und Stoppen
 
@@ -31,8 +36,11 @@ sie selbst wieder startest.
 Der Smart Configurator zeigt, wie sich Netz und Erkennung entwickeln. Im Protokoll der App steht nach jedem Training ein kurzer
 Bericht: links das heutige Netz, rechts das neue.
 
+Jedes geprüfte Netz bekommt eine fortlaufende Nummer je Monat, auch ein abgelehntes: `2027-01-02` ist das zweite Netz im Januar 2027.
+Dahinter steht der technische Name.
+
 ```
-hallo_habitron: training accepted, new net p19b-h20270104031500
+hallo_habitron: net 2027-01-02 accepted, p19b-h20270104031500
   real_calls           40 -> 45    of 50      80.0 % -> 90.0 % (+5)
   false_triggers        2 -> 2     of 50       4.0 % -> 4.0 % (+0)
 ```

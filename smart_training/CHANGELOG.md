@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.1.7
+
+- Jedes geprüfte Netz hat eine fortlaufende Nummer je Monat, zum Beispiel 2026-12-02. Sie steht auch im Protokoll
+- „Jetzt trainieren“ kann für ein bestimmtes Wake Word gelten
+- In den Texten heißt es jetzt „Aufruf“ statt „Ruf“
+- Der Stand nennt, welche Laufzeit ein mitlaufendes Netz zur Bereitschaft braucht
+
 ## 0.1.6
 
 - Zu kurze Aufnahmen zählen nicht mehr mit. Bisher konnte ein Training deshalb beginnen und mangels brauchbarer Rufe scheitern
