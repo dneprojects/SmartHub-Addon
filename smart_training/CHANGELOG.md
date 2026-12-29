@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.9
+
+- Nach einem verworfenen Netz beginnt das nächste Training einmal schon ab 10 neuen Aufrufen und ohne die Woche Abstand
+- Das Training lernt auch aus Aufnahmen, bei denen nur das neue oder nur das bisherige Netz reagiert hat
+- Das Training verwendet nur noch Aufnahmen mit vollständigem Ton. Ältere Versionen von Smart Controller Touch haben rund 12 % des Tons verloren. Die Zählung der Aufrufe beginnt deshalb neu, gelöscht wird nichts
+
 ## 0.1.8
 
 - Ein neues Netz besteht die Prüfung, wenn es Aufrufe oder Störungen deutlich besser erkennt und das andere nicht wesentlich schlechter wird. Bisher durfte kein einziger Aufruf verloren gehen, eine Verbesserung war aber nicht nötig
