@@ -1,5 +1,16 @@
 # Changelog
 
+## [Unreleased]
+
+### Added
+- Page "Smart Training" while the Home Assistant app of that name runs: switch, pause and start the wake word training, see its state, results and development as charts, activate or reset a net. The training pauses while the hub is busy.
+
+### Changed
+- Firmware updates wait only while a reachable module has a new address, another channel or its removal open; missing or unreachable modules and open settings or automations no longer block them. The message names the modules.
+
+### Fixed
+- Updating all modules at once no longer counts planned or missing modules in.
+
 ## [4.0.12] — 2026-12-25
 
 ### Changed
