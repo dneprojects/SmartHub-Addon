@@ -1,0 +1,9 @@
+configuration:
+  log_level:
+    name: Protokollstufe
+    description: Wie ausführlich die App protokolliert.
+  benchmark:
+    name: Geschwindigkeit messen
+    description: >-
+      Misst beim nächsten Start einmal, wie lange ein Training auf diesem Gerät dauern würde. Das dauert wenige
+      Minuten. Danach wieder ausschalten.

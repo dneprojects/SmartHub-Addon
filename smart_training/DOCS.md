@@ -1,0 +1,51 @@
+# Smart Training
+
+Smart Training kann die Wake-Word-Erkennung deiner Raumcontroller an die Stimmen in deinem Haushalt anpassen. Du bedienst es im
+Smart Configurator des Smart Hub, nicht hier.
+
+**Experimentell:** Die App ist auf dem Raspberry Pi noch nicht erprobt.
+
+## Voraussetzungen
+
+- mindestens ein Smart Controller Touch
+- Habitron-Integration ab 3.5.5b1 und ein dazu passender Smart Hub als App auf demselben Gerät
+- in der App der Raumcontroller eingeschaltet: Aufnahmen für das Training senden
+- mindestens 1 GB freier Arbeitsspeicher und genug freier Speicherplatz (bis 9 GB, danach müssen 5 GB frei bleiben)
+
+## Was passiert
+
+1. Die Raumcontroller speichern kurze Aufnahmen rund um das Wake Word.
+   Auch ein knapp verpasster Ruf zählt, wenn du ihn gleich danach mit Erfolg wiederholst.
+2. Sind genug neue Rufe da, beginnt höchstens einmal pro Woche ein Training. Bei Last, Hitze oder Sprachbefehlen pausiert es.
+3. Ein neues Netz wird nur übernommen, wenn es alle neuen Rufe erkennt, die das heutige Netz auch erkennt, und sonst nichts verloren geht.
+   Ist schon ein angepasstes Netz aktiv, muss das neue auch alle Rufe erkennen, die dieses erkennt.
+4. Es läuft zuerst nur mit, ohne zu entscheiden. Als bereit gilt es frühestens nach 7 Tagen und 100 Stunden je Gerät. Automatisch aktiviert wird es in dieser Version nicht.
+
+## Starten und Stoppen
+
+Die Habitron-Integration startet die App, wenn ein Smart Controller Touch zur Anlage gehört. Hast du sie von Hand gestoppt, bleibt sie aus, bis du
+sie selbst wieder startest.
+
+## Entwicklung verfolgen
+
+Der Smart Configurator zeigt, wie sich Netz und Erkennung entwickeln. Im Protokoll der App steht nach jedem Training ein kurzer
+Bericht: links das heutige Netz, rechts das neue.
+
+```
+hallo_habitron: training accepted, new net p19b-h20270104031500
+  real_calls           40 -> 45    of 50      80.0 % -> 90.0 % (+5)
+  false_triggers        2 -> 2     of 50       4.0 % -> 4.0 % (+0)
+```
+
+Bei `false_triggers` und `confusers` ist weniger besser. Die Zahlen im Beispiel sind erfunden.
+
+## Datenschutz
+
+- Aufnahmen, Training und angepasste Netze bleiben auf deinem Gerät.
+- Aufnahmen werden nach 90 Tagen gelöscht, auf Wunsch sofort mit „Zurücksetzen“ und „Aufnahmen löschen“.
+- Die Aufnahmen liegen im Ordner `share`. **Sie können deshalb in deinen Home-Assistant-Backups enthalten sein.**
+
+## Geschwindigkeit messen
+
+„Geschwindigkeit messen“ einschalten und die App neu starten. Das Ergebnis steht nach einigen Minuten im Protokoll und in
+`share/habitron_training/benchmark.json`. Dafür muss das Basispaket schon geladen sein.

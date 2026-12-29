@@ -1,0 +1,9 @@
+configuration:
+  log_level:
+    name: Log level
+    description: How detailed the app logs.
+  benchmark:
+    name: Measure the speed
+    description: >-
+      Measures once at the next start how long a training would take on this device. Takes a few minutes. Switch it off
+      again afterwards.

@@ -1,0 +1,37 @@
+---
+name: "Smart Training"
+description: "Can adapt the wake word recognition of the Smart Controllers to the voices in your home"
+version: "0.1.2"
+slug: "smart_training"
+image: "ghcr.io/dneprojects/smart_training"
+arch:
+  - aarch64
+startup: application
+# The Habitron integration starts it if there is a Smart Controller Touch
+boot: manual
+stage: experimental
+# Operated only through the Smart Configurator: no ingress, no sidebar entry,
+# no ports. No access to devices, to the configuration or to the APIs of Home
+# Assistant and the Supervisor; signing on by discovery needs none.
+discovery:
+  - habitron
+map:
+  - share:rw
+# Stopping saves a running training; must be longer than SAVE_WAIT_S
+timeout: 45
+watchdog: "http://[HOST]:[PORT:8098]/health"
+# Can be loaded or computed again
+backup_exclude:
+  - "base"
+  - "base.new"
+  - "base.old"
+  - "work"
+  - "*/base/*"
+  - "*/base.new/*"
+  - "*/work/*"
+options:
+  log_level: info
+  benchmark: false
+schema:
+  log_level: list(debug|info|warning|error)
+  benchmark: bool
