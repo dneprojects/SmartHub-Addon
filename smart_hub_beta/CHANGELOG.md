@@ -7,6 +7,7 @@
 - Document "Smart Training" on the page "Dokumentation", while that app runs.
 
 ### Changed
+- The line below a page title stands a little apart from it; on the home page it no longer repeats the version.
 - Bundled SC Touch app 1.5.35.
 - Bundled Fanser firmware FANKEY V2.0 rev 74: after a reset the module uses the finger numbering of new ekey readers at once.
 - SC Touch: new nets for the wake words Smart Touch and OK Touch; an own threshold for these two starts again at 0.9.
