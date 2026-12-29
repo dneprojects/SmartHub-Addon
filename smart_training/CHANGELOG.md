@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.4
+
+- Nach einer Pause wegen Hitze geht das Training weiter, sobald der Raspberry Pi abgekühlt ist, statt immer 2 Minuten zu warten
+- Gleiche Pausen stehen höchstens alle 10 Minuten im Protokoll
+
 ## 0.1.3
 
 - Ältere Aufnahmen ohne Angabe des Netzes lassen ein Training nicht mehr fälschlich scheitern
