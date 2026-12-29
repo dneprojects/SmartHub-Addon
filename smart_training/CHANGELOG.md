@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.1
+
+- „Kein Aufruf“ wird schon etwa eine Minute nach dem Geräusch angezeigt. Ein Training verwendet solche Aufnahmen weiter erst nach 15 Minuten
+- Auch leise Geräusche, die knapp nicht ausgelöst haben, zählen als „Kein Aufruf“. Die bisherige Lautstärkegrenze hat sie auf manchen Geräten fast alle verworfen
+
 ## 0.2.0
 
 - Neue Aufnahmen werden nach wenigen Sekunden gezählt, auch während eines Trainings. Bisher dauerte es bis zu 10 Minuten
