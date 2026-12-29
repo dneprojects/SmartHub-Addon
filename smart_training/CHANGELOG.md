@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2
+
+- Für das nächste Training zählen alle neuen Aufnahmen, aus denen es lernt, also auch Störgeräusche und wiederholte Aufrufe. Bisher zählten nur neue Aufrufe
+
 ## 0.2.1
 
 - „Kein Aufruf“ wird schon etwa eine Minute nach dem Geräusch angezeigt. Ein Training verwendet solche Aufnahmen weiter erst nach 15 Minuten

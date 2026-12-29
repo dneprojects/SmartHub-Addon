@@ -17,8 +17,8 @@ Smart Configurator des Smart Hub, nicht hier.
 1. Die Raumcontroller speichern kurze Aufnahmen rund um das Wake Word. Verwendet werden nur Aufnahmen mit vollständigem Ton; ältere Versionen von
    Smart Controller Touch haben einen Teil des Tons verloren.
    Auch ein knapp nicht erkannter Aufruf zählt, wenn du ihn gleich danach mit Erfolg wiederholst.
-2. Sind genug neue Aufrufe da, beginnt höchstens einmal pro Woche ein Training. Bei Last, Hitze oder Sprachbefehlen pausiert es.
-   Nach einem verworfenen Netz geht es einmal schneller: Dann genügen 10 neue Aufrufe, ohne die Woche Abstand.
+2. Sind 30 neue Aufnahmen da, beginnt höchstens einmal pro Woche ein Training. Es zählen alle, aus denen es lernt: Aufrufe und Störgeräusche. Bei Last, Hitze oder Sprachbefehlen pausiert es.
+   Nach einem verworfenen Netz geht es einmal schneller: Dann genügen 10 neue Aufnahmen, ohne die Woche Abstand.
 3. Ein neues Netz wird nur übernommen, wenn es Aufrufe deutlich besser erkennt oder deutlich seltener auf Störungen anspringt und das
    andere dabei nicht wesentlich schlechter wird. Verglichen wird mit dem Netz, das gerade entscheidet.
 4. Besteht ein neues Netz die Prüfung, wird es sofort verwendet. Das bisherige läuft mindestens 7 Tage und 100 Stunden zur Kontrolle mit. War es deutlich
