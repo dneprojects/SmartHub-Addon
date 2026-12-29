@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.0
+
+- Neue Aufnahmen werden nach wenigen Sekunden gezählt, auch während eines Trainings. Bisher dauerte es bis zu 10 Minuten
+- Auch ein Netz, das seit einer Version vor 0.1.8 nur mitläuft, wird nach dem Update sofort verwendet. Das bisherige läuft zur Kontrolle mit
+
 ## 0.1.9
 
 - Nach einem verworfenen Netz beginnt das nächste Training einmal schon ab 10 neuen Aufrufen und ohne die Woche Abstand
