@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.5
+
+- Störgeräusche zählen beim Training dreimal so viel, damit neue Netze seltener falsch auslösen
+
 ## 0.1.4
 
 - Nach einer Pause wegen Hitze geht das Training weiter, sobald der Raspberry Pi abgekühlt ist, statt immer 2 Minuten zu warten
