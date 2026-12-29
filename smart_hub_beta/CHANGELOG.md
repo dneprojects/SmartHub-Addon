@@ -3,11 +3,12 @@
 ## [Unreleased]
 
 ### Added
-- Page "Smart Training" while the Home Assistant app of that name runs: switch, pause and start the wake word training, see its state, results and development as charts, activate or reset a net. The page keeps itself up to date. The training pauses while the hub is busy.
+- Page "Smart Training" while the Home Assistant app of that name runs: switch, pause and start the wake word training, see its state, results and charts, activate or reset a net. The page keeps itself up to date. The training pauses while the hub is busy.
 - Document "Smart Training" on the page "Dokumentation", while that app runs.
 
 ### Changed
 - Bundled SC Touch app 1.5.32.
+- Bundled Fanser firmware FANKEY V2.0 rev 74: after a reset the module uses the finger numbering of new ekey readers at once.
 - SC Touch: new nets for the wake words Smart Touch and OK Touch; an own threshold for these two starts again at 0.9.
 - SC Touch: the switch for sending wake word recordings goes off once with the update, please switch it on again where wanted.
 - Firmware updates wait only while a reachable module has a new address, another channel or its removal open; missing or unreachable modules and open settings or automations no longer block them. The message names the modules.
@@ -15,6 +16,8 @@
 ### Fixed
 - SC Touch: a command spoken quietly or from a distance is no longer cut off after 3 seconds.
 - Updating all modules at once no longer counts planned or missing modules in.
+- Firmware updates of the Fanser (Smart Com E), Smart Detect 180-2, Smart Sensor and Smart Dim-2 are offered again.
+- Firmware of the Fanser can no longer be sent by mistake to an older keypad, which reports the same type.
 
 ## [4.0.12] — 2026-12-25
 
