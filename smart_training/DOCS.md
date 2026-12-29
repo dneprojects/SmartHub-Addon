@@ -17,14 +17,13 @@ Smart Configurator des Smart Hub, nicht hier.
 1. Die Raumcontroller speichern kurze Aufnahmen rund um das Wake Word.
    Auch ein knapp nicht erkannter Aufruf zählt, wenn du ihn gleich danach mit Erfolg wiederholst.
 2. Sind genug neue Aufrufe da, beginnt höchstens einmal pro Woche ein Training. Bei Last, Hitze oder Sprachbefehlen pausiert es.
-3. Ein neues Netz wird nur übernommen, wenn es alle neuen Aufrufe erkennt, die das heutige Netz auch erkennt, und sonst nichts verloren geht.
-   Ist schon ein angepasstes Netz aktiv, muss das neue auch alle Aufrufe erkennen, die dieses erkennt.
-4. Es läuft zuerst nur mit, ohne zu entscheiden. Als bereit gilt es frühestens nach 7 Tagen und 100 Stunden je Gerät, und nur, wenn es dabei auf jedem Gerät
-   - keinen Aufruf verloren hat, den das entscheidende Netz erkannt hat,
-   - mindestens einen Aufruf zusätzlich erkannt hätte und
-   - nicht öfter falsch ausgelöst hätte.
+3. Ein neues Netz wird nur übernommen, wenn es Aufrufe deutlich besser erkennt oder deutlich seltener auf Störungen anspringt und das
+   andere dabei nicht wesentlich schlechter wird. Verglichen wird mit dem Netz, das gerade entscheidet.
+4. Besteht ein neues Netz die Prüfung, wird es sofort verwendet. Das bisherige läuft mindestens 7 Tage und 100 Stunden zur Kontrolle mit. War es deutlich
+   besser, schaltet der Raumcontroller von selbst dorthin zurück. Die Aufnahmen werden beim nächsten Training wieder verwendet.
 
-   Automatisch aktiviert wird es in dieser Version nicht.
+   Dafür müssen auch Habitron-Integration und Smart Controller Touch dazu passen. Mit älteren läuft das neue Netz nur mit. Bereit ist es dann
+   nach derselben Zeit, wenn es keinen Aufruf verloren, mindestens einen zusätzlich erkannt und nicht öfter falsch ausgelöst hätte. Du aktivierst es selbst.
 
 ## Starten und Stoppen
 

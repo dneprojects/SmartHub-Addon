@@ -10,7 +10,7 @@ Passt die Wake-Word-Erkennung der Smart Controller Touch an die Stimmen in deine
 
 - Das Training läuft auf deinem Gerät. Aufnahmen und angepasste Netze verlassen es nicht.
 - Bedient wird sie im Smart Configurator des Smart Hub, sie hat keine eigene Seite.
-- Ein neues Netz läuft zuerst nur mit. Es entscheidet erst, wenn du es aktivierst.
+- Besteht ein neues Netz die Prüfung, wird es sofort verwendet. Das bisherige läuft zur Kontrolle mit, und bei Problemen geht es von selbst dorthin zurück. Mit älteren Versionen von Integration oder Smart Controller Touch läuft ein neues Netz nur mit, bis du es aktivierst.
 
 ## Voraussetzungen
 

@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.8
+
+- Ein neues Netz besteht die Prüfung, wenn es Aufrufe oder Störungen deutlich besser erkennt und das andere nicht wesentlich schlechter wird. Bisher durfte kein einziger Aufruf verloren gehen, eine Verbesserung war aber nicht nötig
+- Verglichen wird mit dem Netz, das gerade entscheidet
+- Ein bestandenes Netz wird sofort verwendet, das bisherige läuft zur Kontrolle mit. Das braucht neue Versionen von Integration und Smart Controller Touch; bis dahin bleibt es beim Mitlaufen und Aktivieren
+
 ## 0.1.7
 
 - Jedes geprüfte Netz hat eine fortlaufende Nummer je Monat, zum Beispiel 2026-12-02. Sie steht auch im Protokoll
