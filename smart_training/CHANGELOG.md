@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.3
+
+- Jedes geprüfte Netz bekommt einen Gesamtwert aus Erkennung und Ruhe, auch die bisherigen
+- Je Art von Aufnahme steht zusätzlich fest, wie viele seit dem letzten Training dazugekommen sind
+- Für das Netz im Betrieb gibt es Zahlen aus dem Alltag: verstandene Befehle und Auslösungen ohne Befehl
+
 ## 0.2.2
 
 - Für das nächste Training zählen alle neuen Aufnahmen, aus denen es lernt, also auch Störgeräusche und wiederholte Aufrufe. Bisher zählten nur neue Aufrufe
