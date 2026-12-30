@@ -14,13 +14,13 @@ Smart Configurator des Smart Hub, nicht hier.
 
 ## Was passiert
 
-1. Die Raumcontroller speichern kurze Aufnahmen rund um das Wake Word. Verwendet werden nur Aufnahmen mit vollständigem Ton; ältere Versionen von
-   Smart Controller Touch haben einen Teil des Tons verloren.
+1. Die Raumcontroller speichern kurze Aufnahmen rund um das Wake Word. Verwendet werden nur Aufnahmen mit vollständigem Audio-Signal; ältere Versionen von
+   Smart Controller Touch haben einen Teil des Audio-Signals verloren.
    Auch ein knapp nicht erkannter Aufruf zählt, wenn du ihn gleich danach mit Erfolg wiederholst.
 2. Sind 30 neue Aufnahmen da, beginnt höchstens einmal pro Woche ein Training. Es zählen alle, aus denen es lernt: Aufrufe und Störgeräusche. Bei Last, Hitze oder Sprachbefehlen pausiert es.
    Nach einem verworfenen Netz geht es einmal schneller: Dann genügen 10 neue Aufnahmen, ohne die Woche Abstand.
 3. Ein neues Netz wird nur übernommen, wenn es Aufrufe deutlich besser erkennt oder deutlich seltener auf Störungen anspringt und das
-   andere dabei nicht wesentlich schlechter wird. Verglichen wird mit dem Netz, das gerade entscheidet.
+   andere dabei nicht wesentlich schlechter wird. Etwa genauso gut genügt, wenn es aus mindestens 10 Aufrufen mehr gelernt hat. Verglichen wird mit dem Netz, das gerade entscheidet.
 4. Besteht ein neues Netz die Prüfung, wird es sofort verwendet. Das bisherige läuft mindestens 7 Tage und 100 Stunden zur Kontrolle mit. War es deutlich
    besser, schaltet der Raumcontroller von selbst dorthin zurück. Die Aufnahmen werden beim nächsten Training wieder verwendet.
 
@@ -51,7 +51,7 @@ Bei `false_triggers` und `confusers` ist weniger besser. Die Zahlen im Beispiel 
 ## Datenschutz
 
 - Aufnahmen, Training und angepasste Netze bleiben auf deinem Gerät.
-- Aufnahmen werden nach 90 Tagen gelöscht, auf Wunsch sofort mit „Zurücksetzen“ und „Aufnahmen löschen“.
+- Aufnahmen werden nach 90 Tagen gelöscht. Was das Training daraus gelernt hat, bleibt als Lernvorrat aus Merkmalen erhalten, ohne Audio-Signal, damit es ältere Stimmen nicht vergisst. „Zurücksetzen“ mit „Aufnahmen löschen“ entfernt beides sofort.
 - Die Aufnahmen liegen im Ordner `share`. **Sie können deshalb in deinen Home-Assistant-Backups enthalten sein.**
 
 ## Geschwindigkeit messen

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.7
+
+- Das Training vergisst ältere Aufnahmen nicht mehr: Nach 90 Tagen wird das Audio-Signal gelöscht, ein Lernvorrat aus Merkmalen bleibt, je Wake Word bis zu 300 Aufrufe und 300 Störgeräusche
+- Ein neues Netz besteht auch dann, wenn es etwa genauso gut ist wie das bisherige (höchstens 1 Punkt weniger beim Gesamtwert) und aus mindestens 10 Aufrufen mehr gelernt hat. Die Grenzen für verlorene Aufrufe und Fehlauslösungen gelten weiter
+
 ## 0.2.6
 
 - Die Prüfung ist fairer: Ein Aufruf zählt auch dann als erkannt, wenn ein Netz einen Moment später auslöst als das Netz, das ihn aufgenommen hat. Bisher sah das ausgelieferte Netz deshalb schlechter aus, als es ist
@@ -38,7 +43,7 @@
 
 - Nach einem verworfenen Netz beginnt das nächste Training einmal schon ab 10 neuen Aufrufen und ohne die Woche Abstand
 - Das Training lernt auch aus Aufnahmen, bei denen nur das neue oder nur das bisherige Netz reagiert hat
-- Das Training verwendet nur noch Aufnahmen mit vollständigem Ton. Ältere Versionen von Smart Controller Touch haben rund 12 % des Tons verloren. Die Zählung der Aufrufe beginnt deshalb neu, gelöscht wird nichts
+- Das Training verwendet nur noch Aufnahmen mit vollständigem Audio-Signal. Ältere Versionen von Smart Controller Touch haben rund 12 % des Audio-Signals verloren. Die Zählung der Aufrufe beginnt deshalb neu, gelöscht wird nichts
 
 ## 0.1.8
 
