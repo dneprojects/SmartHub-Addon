@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.6
+
+- Die Prüfung ist fairer: Ein Aufruf zählt auch dann als erkannt, wenn ein Netz einen Moment später auslöst als das Netz, das ihn aufgenommen hat. Bisher sah das ausgelieferte Netz deshalb schlechter aus, als es ist
+- Aus demselben Grund wurden gute Aufrufe aussortiert. Das Training verwendet sie jetzt
+- Gesamtwerte früherer Trainings bleiben, wie sie sind, und sind mit neuen nur ungefähr vergleichbar
+
 ## 0.2.5
 
 - Bei Auslösungen ohne Befehl steht zusätzlich fest, wie oft ein Text erkannt wurde
