@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.5
+
+- Bei Auslösungen ohne Befehl steht zusätzlich fest, wie oft ein Text erkannt wurde
+
 ## 0.2.4
 
 - Der früheste nächste Lauf und die nötigen zurückgehaltenen Aufrufe stehen für jedes Wake Word einzeln fest
