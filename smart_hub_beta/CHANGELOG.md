@@ -12,6 +12,7 @@
 
 ### Changed
 - Clearer texts on the tiles "Hub" and "Module" of the start page.
+- The numbers in the step chips stand in the middle.
 - The line below a page title stands a little apart from it; on the home page it no longer repeats the version.
 - Bundled SC Touch app 1.5.35.
 - Bundled Fanser firmware FANKEY V2.0 rev 74: after a reset the module uses the finger numbering of new ekey readers at once.
@@ -20,6 +21,9 @@
 - Firmware updates wait only while a reachable module has a new address, another channel or its removal open; missing or unreachable modules and open settings or automations no longer block them. The message names the modules.
 
 ### Fixed
+- A stored plan brings back only what was still open in it; automations, groups and modules changed since stay as they are.
+- The menu entry "Smart Training" has its icon on the start page too.
+- The search for a missing module at every start, announced for 4.0.11, never ran; now it does.
 - SC Touch: a command spoken quietly or from a distance is no longer cut off after 3 seconds.
 - SC Touch: about 12 % of the microphone sound was lost.
 - SC Touch: the confirmation tone was missing at the first wake word after a start of the app.
