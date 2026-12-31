@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.9
+
+- Das Training geht schneller: Aufnahmen, die schon im Lernvorrat liegen, werden nicht noch einmal vorbereitet
+- Im Protokoll steht nach jedem Training die Rechenzeit für Vorbereiten, Lernen und Prüfen
+
 ## 0.2.8
 
 - Jedes Wake Word lässt sich einzeln auf das ausgelieferte Netz zurücksetzen, auf Wunsch auch mit seinen Aufnahmen. Die Schaltfläche dafür kommt mit einer neuen Version von Smart Hub
