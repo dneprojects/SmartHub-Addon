@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.8
+
+- Jedes Wake Word lässt sich einzeln auf das ausgelieferte Netz zurücksetzen, auf Wunsch auch mit seinen Aufnahmen. Die Schaltfläche dafür kommt mit einer neuen Version von Smart Hub
+- Zurücksetzen löscht auch die Statistik der bisherigen und der verworfenen Netze
+
 ## 0.2.7
 
 - Das Training vergisst ältere Aufnahmen nicht mehr: Nach 90 Tagen wird das Audio-Signal gelöscht, ein Lernvorrat aus Merkmalen bleibt, je Wake Word bis zu 300 Aufrufe und 300 Störgeräusche
