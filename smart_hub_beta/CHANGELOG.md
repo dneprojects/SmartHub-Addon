@@ -5,10 +5,13 @@
 ### Added
 - Page "Smart Training" while the Home Assistant app of that name runs: switch, pause and start the wake word training, see its state, results and charts, activate a net, reset one wake word or all. The page keeps itself up to date. The training pauses while the hub is busy.
 - Page "Smart Training": rating of the net in use, comparison with the old net, everyday use, development and recordings per wake word, all on one page (Smart Training 0.2.3).
+- Page "Smart Training": swipe, tilt wheel or arrow keys left/right change the wake word and stay at the same section.
+- Page "Smart Training": the chart of the nets shows the total of the net used until then beside each new one.
 - Tile "Smart Training" on the start page while that app runs, with a note on errors, a pause, a training or a new net nobody has looked at yet.
 - Document "Smart Training" on the page "Dokumentation", while that app runs.
 
 ### Changed
+- Clearer texts on the tiles "Hub" and "Module" of the start page.
 - The line below a page title stands a little apart from it; on the home page it no longer repeats the version.
 - Bundled SC Touch app 1.5.35.
 - Bundled Fanser firmware FANKEY V2.0 rev 74: after a reset the module uses the finger numbering of new ekey readers at once.
