@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.10
+
+- Verwendet wird das Mittel aus den drei trainierten Netzen statt eines davon. So hängt das Ergebnis weniger vom Zufall beim Training ab. Das gemittelte Netz muss dieselbe Prüfung bestehen
+
 ## 0.2.9
 
 - Das Training geht schneller: Aufnahmen, die schon im Lernvorrat liegen, werden nicht noch einmal vorbereitet

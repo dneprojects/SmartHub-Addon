@@ -1,7 +1,7 @@
 ---
 name: "Smart Training"
 description: "Can adapt the wake word recognition of the Smart Controllers to the voices in your home"
-version: "0.2.9"
+version: "0.2.10"
 slug: "smart_training"
 image: "ghcr.io/dneprojects/smart_training"
 arch:
