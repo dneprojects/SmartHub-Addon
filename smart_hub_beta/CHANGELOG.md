@@ -3,7 +3,7 @@
 ## [Unreleased]
 
 ### Added
-- Page "Smart Training" while the Home Assistant app of that name runs: switch, pause and start the wake word training, see its state, results and charts, activate or reset a net. The page keeps itself up to date. The training pauses while the hub is busy.
+- Page "Smart Training" while the Home Assistant app of that name runs: switch, pause and start the wake word training, see its state, results and charts, activate a net, reset one wake word or all. The page keeps itself up to date. The training pauses while the hub is busy.
 - Page "Smart Training": rating of the net in use, comparison with the old net, everyday use, development and recordings per wake word, all on one page (Smart Training 0.2.3).
 - Tile "Smart Training" on the start page while that app runs, with a note on errors, a pause, a training or a new net nobody has looked at yet.
 - Document "Smart Training" on the page "Dokumentation", while that app runs.
