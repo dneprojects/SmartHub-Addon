@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.11
+
+- Das Protokoll vergleicht das neue Netz mit dem Netz im Betrieb, denn danach wird entschieden. Die Zahl des ausgelieferten Netzes steht dahinter. Bisher stand nur diese dort
+- Ist ein Netz nicht deutlich besser, steht im Protokoll, was dafür gefehlt hat
+
 ## 0.2.10
 
 - Verwendet wird das Mittel aus den drei trainierten Netzen statt eines davon. So hängt das Ergebnis weniger vom Zufall beim Training ab. Das gemittelte Netz muss dieselbe Prüfung bestehen

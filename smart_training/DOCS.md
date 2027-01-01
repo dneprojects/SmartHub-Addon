@@ -35,7 +35,8 @@ sie selbst wieder startest.
 ## Entwicklung verfolgen
 
 Der Smart Configurator zeigt, wie sich Netz und Erkennung entwickeln. Im Protokoll der App steht nach jedem Training ein kurzer
-Bericht: links das heutige Netz, rechts das neue.
+Bericht: links das heutige Netz, rechts das neue. Ist schon ein nachtrainiertes Netz im Betrieb, steht die Zahl des ausgelieferten
+dahinter. Wurde ein Netz abgelehnt, weil es nicht deutlich besser ist, steht darunter, was gefehlt hat.
 
 Jedes geprüfte Netz bekommt eine fortlaufende Nummer je Monat, auch ein abgelehntes: `2027-01-02` ist das zweite Netz im Januar 2027.
 Dahinter steht der technische Name.
