@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.12
+
+- Ein neues Netz muss nicht mehr deutlich besser sein. Es wird übernommen, wenn es aus mehr Aufrufen gelernt hat und der Gesamtwert nicht niedriger ist als beim Netz im Betrieb, bei mindestens 10 Aufrufen mehr höchstens 1 Punkt. Ohne zusätzliche Aufrufe muss der Gesamtwert höher sein
+- Die Grenzen für verlorene Aufrufe und Fehlauslösungen gelten weiter. Nur bei künstlichen Stimmen darf doppelt so viel verloren gehen, wenn echte Aufrufe dafür besser erkannt werden
+- Geprüft wird nur noch das gemittelte Netz, das auch verwendet wird, nicht mehr jeder einzelne Lauf
+
 ## 0.2.11
 
 - Das Protokoll vergleicht das neue Netz mit dem Netz im Betrieb, denn danach wird entschieden. Die Zahl des ausgelieferten Netzes steht dahinter. Bisher stand nur diese dort

@@ -19,8 +19,8 @@ Smart Configurator des Smart Hub, nicht hier.
    Auch ein knapp nicht erkannter Aufruf zählt, wenn du ihn gleich danach mit Erfolg wiederholst.
 2. Sind 30 neue Aufnahmen da, beginnt höchstens einmal pro Woche ein Training. Es zählen alle, aus denen es lernt: Aufrufe und Störgeräusche. Bei Last, Hitze oder Sprachbefehlen pausiert es.
    Nach einem verworfenen Netz geht es einmal schneller: Dann genügen 10 neue Aufnahmen, ohne die Woche Abstand.
-3. Ein neues Netz wird nur übernommen, wenn es Aufrufe deutlich besser erkennt oder deutlich seltener auf Störungen anspringt und das
-   andere dabei nicht wesentlich schlechter wird. Etwa genauso gut genügt, wenn es aus mindestens 10 Aufrufen mehr gelernt hat. Verglichen wird mit dem Netz, das gerade entscheidet.
+3. Ein neues Netz wird übernommen, wenn es aus mehr Aufrufen gelernt hat, insgesamt nicht schlechter ist und weder deutlich Aufrufe verliert
+   noch öfter falsch auslöst. Echte Aufrufe zählen dabei mehr als künstliche Stimmen. Verglichen wird mit dem Netz, das gerade entscheidet.
 4. Besteht ein neues Netz die Prüfung, wird es sofort verwendet. Das bisherige läuft mindestens 7 Tage und 100 Stunden zur Kontrolle mit. War es deutlich
    besser, schaltet der Raumcontroller von selbst dorthin zurück. Die Aufnahmen werden beim nächsten Training wieder verwendet.
 
@@ -36,7 +36,7 @@ sie selbst wieder startest.
 
 Der Smart Configurator zeigt, wie sich Netz und Erkennung entwickeln. Im Protokoll der App steht nach jedem Training ein kurzer
 Bericht: links das heutige Netz, rechts das neue. Ist schon ein nachtrainiertes Netz im Betrieb, steht die Zahl des ausgelieferten
-dahinter. Wurde ein Netz abgelehnt, weil es nicht deutlich besser ist, steht darunter, was gefehlt hat.
+dahinter. Wurde ein Netz abgelehnt, weil es insgesamt schlechter ist, stehen darunter die Gesamtwerte.
 
 Jedes geprüfte Netz bekommt eine fortlaufende Nummer je Monat, auch ein abgelehntes: `2027-01-02` ist das zweite Netz im Januar 2027.
 Dahinter steht der technische Name.
