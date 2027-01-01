@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.2.13
+
+- Ähnlich klingende Wörter zählen nicht mehr zum Gesamtwert. Es sind künstliche Stimmen, und zwei einzelne Aufnahmen konnten den Wert um mehr als 5 Punkte senken. Alle Gesamtwerte werden dadurch etwas höher, auch die früheren Trainings
+- Ähnliche Wörter haben weiter eine eigene Grenze: höchstens 1 Auslösung mehr als beim Netz im Betrieb, 2, wenn echte Aufrufe besser erkannt werden. Gegen das ausgelieferte Netz bleibt es bei höchstens 1 mehr
+
 ## 0.2.12
 
 - Ein neues Netz muss nicht mehr deutlich besser sein. Es wird übernommen, wenn es aus mehr Aufrufen gelernt hat und der Gesamtwert nicht niedriger ist als beim Netz im Betrieb, bei mindestens 10 Aufrufen mehr höchstens 1 Punkt. Ohne zusätzliche Aufrufe muss der Gesamtwert höher sein
