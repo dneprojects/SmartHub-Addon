@@ -13,6 +13,7 @@
 ### Changed
 - Clearer texts on the tiles "Hub" and "Module" of the start page.
 - The numbers in the step chips stand in the middle.
+- The progress bar of firmware updates is red like all others.
 - The line below a page title stands a little apart from it; on the home page it no longer repeats the version.
 - Bundled SC Touch app 1.5.35.
 - Bundled Fanser firmware FANKEY V2.0 rev 74: after a reset the module uses the finger numbering of new ekey readers at once.
