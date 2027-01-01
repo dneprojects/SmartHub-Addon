@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.14
+
+- Eine Fehlauslösung bei Gesprächen kostet nur noch 1 statt 5 Punkte beim Gesamtwert. Bisher war 1 mehr als beim Netz im Betrieb zwar erlaubt, führte über den Gesamtwert aber fast immer zur Ablehnung. Mehr als 1 zusätzliche bleibt verboten
+
 ## 0.2.13
 
 - Ähnlich klingende Wörter zählen nicht mehr zum Gesamtwert. Es sind künstliche Stimmen, und zwei einzelne Aufnahmen konnten den Wert um mehr als 5 Punkte senken. Alle Gesamtwerte werden dadurch etwas höher, auch die früheren Trainings
