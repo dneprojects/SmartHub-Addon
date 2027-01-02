@@ -9,15 +9,19 @@
 - Page "Smart Training": the chart of the nets shows the total of the net used until then beside each new one.
 - Tile "Smart Training" on the start page while that app runs, with a note on errors, a pause, a training or a new net nobody has looked at yet.
 - Document "Smart Training" on the page "Dokumentation", while that app runs.
+- Dark scheme, automatic: follows Home Assistant, the Habitron app or the device.
 
 ### Changed
 - Clearer texts on the tiles "Hub" and "Module" of the start page.
 - The numbers in the step chips stand in the middle.
 - The progress bar of firmware updates is red like all others.
+- A chosen module on the update page carries a red bar at the bottom instead of a red frame.
+- Grey and orange texts are darker in the light scheme, easier to read.
 - The line below a page title stands a little apart from it; on the home page it no longer repeats the version.
-- Bundled SC Touch app 1.5.35.
+- Bundled SC Touch app 1.5.36.
 - Bundled Fanser firmware FANKEY V2.0 rev 74: after a reset the module uses the finger numbering of new ekey readers at once.
 - SC Touch: new nets for the wake words Smart Touch and OK Touch; an own threshold for these two starts again at 0.9.
+- SC Touch: a second check keeps the wake words OK Touch and OK House apart.
 - SC Touch: the switch for sending wake word recordings goes off once with the update, please switch it on again where wanted.
 - Firmware updates wait only while a reachable module has a new address, another channel or its removal open; missing or unreachable modules and open settings or automations no longer block them. The message names the modules.
 
