@@ -17,6 +17,7 @@
 - The progress bar of firmware updates is red like all others.
 - A chosen module on the update page carries a red bar at the bottom instead of a red frame.
 - Grey and orange texts are darker in the light scheme, easier to read.
+- Device photos are cut out and stand free on the page, without a light box in the dark scheme.
 - The line below a page title stands a little apart from it; on the home page it no longer repeats the version.
 - Bundled SC Touch app 1.5.36.
 - Bundled Fanser firmware FANKEY V2.0 rev 74: after a reset the module uses the finger numbering of new ekey readers at once.
